@@ -1,0 +1,329 @@
+{
+ "timezone": "Europe/Paris",
+ "slots": {
+  "night": "00:03",
+  "morning": "08:03",
+  "evening": "18:03"
+ },
+ "base_urls": [
+  "https://romaindias-pixel.github.io/vulgarized-sport/",
+  "https://raw.githubusercontent.com/romaindias-pixel/vulgarized-sport/main/"
+ ],
+ "accounts": {
+  "instagram": "17841446997727978",
+  "tiktok": "_000kGRYwF2wwf-7eQuPPMg5fpUxtEbe1XUO"
+ },
+ "posts": [
+  {
+   "id": "isner-mahut-2010",
+   "date": "2026-12-15",
+   "slot": "morning",
+   "sport": "tennis",
+   "status": "approved",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/isner-mahut-2010.mp4",
+   "story_video": "videos/isner-mahut-2010.mp4",
+   "cover": "covers/isner-mahut-2010.jpg",
+   "instagram_caption": "11 hours, 3 days… for ONE tennis match 🎾😵 Wimbledon 2010: 70-68 in the fifth set. Could you watch the whole thing? 👇\n\n#tennis #wimbledon #isner #mahut #sportshistory",
+   "tiktok_caption": "11 hours, 3 days… for ONE tennis match 🎾😵 Wimbledon 2010: 70-68 in the fifth set. Could you watch the whole thing? 👇 #tennis #wimbledon #tennistiktok #sportshistory #johnisner",
+   "youtube": {
+    "title": "One tennis match… 3 DAYS? Isner vs Mahut, Wimbledon 2010",
+    "description": "11 hours, 3 days… for ONE tennis match 🎾😵 Wimbledon 2010: 70-68 in the fifth set. Could you watch the whole thing? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#tennis #wimbledon #isner #mahut #sportshistory #shorts",
+    "tags": [
+     "tennis",
+     "wimbledon",
+     "john isner",
+     "nicolas mahut",
+     "longest match",
+     "sports history"
+    ]
+   }
+  },
+  {
+   "id": "hidilyn-diaz-2021",
+   "date": "2026-12-15",
+   "slot": "morning",
+   "sport": "weightlifting",
+   "status": "approved",
+   "platforms": [
+    "youtube",
+    "instagram_story"
+   ],
+   "video": "videos/hidilyn-diaz-2021.mp4",
+   "story_video": "videos/hidilyn-diaz-2021-story.mp4",
+   "cover": "covers/hidilyn-diaz-2021.jpg",
+   "instagram_caption": "Is it possible to win Olympic gold… after training with bamboo and bottles of water? 🏋️‍♀️🇵🇭 The incredible story of Hidilyn Diaz, the first Olympic champion in Philippine history. Which story should we tell next? 👇\n\n#hidilyndiaz #weightlifting #philippines #olympics #sports",
+   "tiktok_caption": "Is it possible to win Olympic gold… after training with bamboo and bottles of water? 🏋️‍♀️🇵🇭 The incredible story of Hidilyn Diaz, the first Olympic champion in Philippine history. Which story should we tell next? 👇 ",
+   "youtube": {
+    "title": "Olympic gold after training with BAMBOO? Hidilyn Diaz, Tokyo 2021",
+    "description": "Is it possible to win Olympic gold… after training with bamboo and bottles of water? 🏋️‍♀️🇵🇭 The incredible story of Hidilyn Diaz, the first Olympic champion in Philippine history. Which story should we tell next? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#hidilyndiaz #weightlifting #philippines #olympics #sports #shorts",
+    "tags": [
+     "hidilyn diaz",
+     "weightlifting",
+     "philippines",
+     "olympics",
+     "tokyo 2021"
+    ]
+   }
+  },
+  {
+   "id": "derek-redmond-1992",
+   "date": "2026-12-15",
+   "slot": "evening",
+   "sport": "athletics",
+   "status": "approved",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/derek-redmond-1992.mp4",
+   "story_video": "videos/derek-redmond-1992.mp4",
+   "cover": "covers/derek-redmond-1992.jpg",
+   "instagram_caption": "Last place… and 65,000 people on their feet ❤️ Barcelona 1992: Derek Redmond, a torn hamstring, and his dad Jim. Tag someone who'd never let you fall 👇\n\n#olympics #athletics #trackandfield #inspiration #derekredmond",
+   "tiktok_caption": "Last place… and 65,000 people on their feet ❤️ Barcelona 1992: Derek Redmond, a torn hamstring, and his dad Jim. Tag someone who'd never let you fall 👇 #olympics #athletics #fatherandson #inspiration #derekredmond",
+   "youtube": {
+    "title": "He finished LAST… and 65,000 people stood up | Derek Redmond, Barcelona 1992",
+    "description": "Last place… and 65,000 people on their feet ❤️ Barcelona 1992: Derek Redmond, a torn hamstring, and his dad Jim. Tag someone who'd never let you fall 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#olympics #athletics #trackandfield #inspiration #derekredmond #shorts",
+    "tags": [
+     "derek redmond",
+     "olympics",
+     "athletics",
+     "barcelona 1992",
+     "father and son"
+    ]
+   }
+  },
+  {
+   "id": "tuilagi-family",
+   "date": "2026-12-15",
+   "slot": "evening",
+   "sport": "rugby",
+   "status": "approved",
+   "platforms": [
+    "youtube",
+    "instagram_story"
+   ],
+   "video": "videos/tuilagi-family.mp4",
+   "story_video": "videos/tuilagi-family-story.mp4",
+   "cover": "covers/tuilagi-family.jpg",
+   "instagram_caption": "Is it possible for one single family to play for three different countries? 🏉👨‍👦 Samoa, England, France: the incredible story of the Tuilagi family. Which story should we tell next? 👇\n\n#manutuilagi #rugby #samoa #sports #tuilagi",
+   "tiktok_caption": "Is it possible for one single family to play for three different countries? 🏉👨‍👦 Samoa, England, France: the incredible story of the Tuilagi family. Which story should we tell next? 👇 ",
+   "youtube": {
+    "title": "1 family, 3 countries?! The Tuilagi rugby family",
+    "description": "Is it possible for one single family to play for three different countries? 🏉👨‍👦 Samoa, England, France: the incredible story of the Tuilagi family. Which story should we tell next? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#manutuilagi #rugby #samoa #sports #tuilagi #shorts",
+    "tags": [
+     "tuilagi",
+     "rugby",
+     "samoa",
+     "england rugby",
+     "france rugby"
+    ]
+   }
+  },
+  {
+   "id": "usa-ussr-1972",
+   "date": "2026-12-16",
+   "slot": "night",
+   "sport": "basketball",
+   "status": "approved",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/usa-ussr-1972.mp4",
+   "story_video": "videos/usa-ussr-1972.mp4",
+   "cover": "covers/usa-ussr-1972.jpg",
+   "instagram_caption": "3 seconds. Played 3 times. 🏀⏱️ Munich 1972: the most controversial final in Olympic history, and 12 silver medals nobody ever picked up. Was it fair? 👇\n\n#basketball #olympics #sportshistory #usabasketball #munich1972",
+   "tiktok_caption": "3 seconds. Played 3 times. 🏀⏱️ Munich 1972: the most controversial final in Olympic history, and 12 silver medals nobody ever picked up. Was it fair? 👇 #basketball #olympics #sportshistory #usabasketball #controversy",
+   "youtube": {
+    "title": "The last 3 seconds… played 3 TIMES? USA vs USSR, Munich 1972",
+    "description": "3 seconds. Played 3 times. 🏀⏱️ Munich 1972: the most controversial final in Olympic history, and 12 silver medals nobody ever picked up. Was it fair? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#basketball #olympics #sportshistory #usabasketball #munich1972 #shorts",
+    "tags": [
+     "basketball",
+     "olympics",
+     "usa vs ussr",
+     "munich 1972",
+     "sports history"
+    ]
+   }
+  },
+  {
+   "id": "roy-jones-jr-1988",
+   "date": "2026-12-16",
+   "slot": "night",
+   "sport": "boxing",
+   "status": "approved",
+   "platforms": [
+    "youtube",
+    "instagram_story"
+   ],
+   "video": "videos/roy-jones-jr-1988.mp4",
+   "story_video": "videos/roy-jones-jr-1988-story.mp4",
+   "cover": "covers/roy-jones-jr-1988.jpg",
+   "instagram_caption": "Is it possible to land 86 punches to 32… and still lose the Olympic final? 🥊💔 The story of Roy Jones Jr., and the opponent who gave him his gold medal 35 years later. Which story should we tell next? 👇\n\n#royjonesjr #boxing #olympics #olympicboxing #sport",
+   "tiktok_caption": "Is it possible to land 86 punches to 32… and still lose the Olympic final? 🥊💔 The story of Roy Jones Jr., and the opponent who gave him his gold medal 35 years later. Which story should we tell next? 👇 ",
+   "youtube": {
+    "title": "86 punches to 32… and he LOST? Roy Jones Jr, Seoul 1988",
+    "description": "Is it possible to land 86 punches to 32… and still lose the Olympic final? 🥊💔 The story of Roy Jones Jr., and the opponent who gave him his gold medal 35 years later. Which story should we tell next? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#royjonesjr #boxing #olympics #olympicboxing #sport #shorts",
+    "tags": [
+     "roy jones jr",
+     "boxing",
+     "olympics",
+     "seoul 1988",
+     "robbery"
+    ]
+   }
+  },
+  {
+   "id": "crashgate-2008",
+   "date": "2026-12-16",
+   "slot": "morning",
+   "sport": "f1",
+   "status": "approved",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/crashgate-2008.mp4",
+   "story_video": "videos/crashgate-2008.mp4",
+   "cover": "covers/crashgate-2008.jpg",
+   "instagram_caption": "He crashed… on purpose?! 🏎️💥 Singapore 2008, F1's first night race, and the scandal fans call Crashgate. Luck or plan? 👇\n\n#f1 #formula1 #alonso #crashgate #singaporegp",
+   "tiktok_caption": "He crashed… on purpose?! 🏎️💥 Singapore 2008, F1's first night race, and the scandal fans call Crashgate. Luck or plan? 👇 #f1 #formula1 #alonso #crashgate #f1tiktok",
+   "youtube": {
+    "title": "He crashed ON PURPOSE?! F1 Crashgate, Singapore 2008",
+    "description": "He crashed… on purpose?! 🏎️💥 Singapore 2008, F1's first night race, and the scandal fans call Crashgate. Luck or plan? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#f1 #formula1 #alonso #crashgate #singaporegp #shorts",
+    "tags": [
+     "f1",
+     "formula 1",
+     "crashgate",
+     "alonso",
+     "singapore grand prix"
+    ]
+   }
+  },
+  {
+   "id": "eric-the-eel-2000",
+   "date": "2026-12-16",
+   "slot": "morning",
+   "sport": "swimming",
+   "status": "approved",
+   "platforms": [
+    "youtube",
+    "instagram_story"
+   ],
+   "video": "videos/eric-the-eel-2000.mp4",
+   "story_video": "videos/eric-the-eel-2000.mp4",
+   "cover": "covers/eric-the-eel-2000.jpg",
+   "instagram_caption": "Is it possible to win your Olympic race… with the slowest time in history? 🏊‍♂️🐌 The legendary story of Eric \"the Eel\" Moussambani at Sydney 2000. Which story should we tell next? 👇\n\n#erictheeel #swimming #olympics #sports #swimmingpool",
+   "tiktok_caption": "Is it possible to win your Olympic race… with the slowest time in history? 🏊‍♂️🐌 The legendary story of Eric \"the Eel\" Moussambani at Sydney 2000. Which story should we tell next? 👇 ",
+   "youtube": {
+    "title": "The slowest Olympic winner ever? Eric the Eel, Sydney 2000",
+    "description": "Is it possible to win your Olympic race… with the slowest time in history? 🏊‍♂️🐌 The legendary story of Eric \"the Eel\" Moussambani at Sydney 2000. Which story should we tell next? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#erictheeel #swimming #olympics #sports #swimmingpool #shorts",
+    "tags": [
+     "eric the eel",
+     "swimming",
+     "olympics",
+     "sydney 2000",
+     "moussambani"
+    ]
+   }
+  },
+  {
+   "id": "maradona-1994",
+   "date": "2026-12-16",
+   "slot": "evening",
+   "sport": "football",
+   "status": "approved",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/maradona-1994.mp4",
+   "story_video": "videos/maradona-1994.mp4",
+   "cover": "covers/maradona-1994.jpg",
+   "instagram_caption": "Replying to Z 💬 Football's most famous doping scandal: Diego Maradona, World Cup 1994. Got a question? Drop it in the comments 👇\n\n#maradona #football #soccer #worldcup #argentina",
+   "tiktok_caption": "Replying to Z 💬 Football's most famous doping scandal: Diego Maradona, World Cup 1994. Got a question? Drop it in the comments 👇 #maradona #football #soccer #worldcup #doping",
+   "youtube": {
+    "title": "Football's biggest doping scandal? Maradona, World Cup 1994",
+    "description": "Replying to Z 💬 Football's most famous doping scandal: Diego Maradona, World Cup 1994. Got a question? Drop it in the comments 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#maradona #football #soccer #worldcup #argentina #shorts",
+    "tags": [
+     "maradona",
+     "football",
+     "world cup 1994",
+     "doping",
+     "argentina"
+    ]
+   },
+   "note": "On TikTok, post it with 'Reply with video' on Z's comment under the Armstrong video."
+  },
+  {
+   "id": "lance-armstrong",
+   "date": "2026-12-16",
+   "slot": "evening",
+   "sport": "cycling",
+   "status": "approved",
+   "platforms": [
+    "youtube",
+    "instagram_story"
+   ],
+   "video": "videos/lance-armstrong.mp4",
+   "story_video": "videos/lance-armstrong-story.mp4",
+   "cover": "covers/lance-armstrong.jpg",
+   "instagram_caption": "Is it possible to win the Tour de France 7 times… and have ZERO wins? 🚴‍♂️💊 The most famous doping scandal in sports, explained in 60 seconds. Which scandal should we explain next? 👇\n\n#lancearmstrong #tourdefrance #cycling #sports #doping",
+   "tiktok_caption": "Is it possible to win the Tour de France 7 times… and have ZERO wins? 🚴‍♂️💊 The most famous doping scandal in sports, explained in 60 seconds. Which scandal should we explain next? 👇 ",
+   "youtube": {
+    "title": "7 Tour de France wins… and ZERO? Lance Armstrong explained",
+    "description": "Is it possible to win the Tour de France 7 times… and have ZERO wins? 🚴‍♂️💊 The most famous doping scandal in sports, explained in 60 seconds. Which scandal should we explain next? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#lancearmstrong #tourdefrance #cycling #sports #doping #shorts",
+    "tags": [
+     "lance armstrong",
+     "tour de france",
+     "cycling",
+     "doping",
+     "scandal"
+    ]
+   }
+  },
+  {
+   "id": "denmark-euro-1992",
+   "date": "2026-12-17",
+   "slot": "morning",
+   "sport": "football",
+   "status": "approved",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/denmark-euro-1992.mp4",
+   "story_video": "videos/denmark-euro-1992.mp4",
+   "cover": "covers/denmark-euro-1992.jpg",
+   "instagram_caption": "They weren't even supposed to be there… and they won it all 🏆🇩🇰 Euro 1992: Denmark got called back from holiday and became champions of Europe. Which underdog story next? 👇\n\n#football #soccer #denmark #euro #footballhistory",
+   "tiktok_caption": "They weren't even supposed to be there… and they won it all 🏆🇩🇰 Euro 1992: Denmark got called back from holiday and became champions of Europe. Which underdog story next? 👇 #football #soccer #denmark #euros #footballtiktok",
+   "youtube": {
+    "title": "Called back from HOLIDAY… and won the Euro? Denmark 1992",
+    "description": "They weren't even supposed to be there… and they won it all 🏆🇩🇰 Euro 1992: Denmark got called back from holiday and became champions of Europe. Which underdog story next? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#football #soccer #denmark #euro #footballhistory #shorts",
+    "tags": [
+     "denmark",
+     "euro 1992",
+     "football",
+     "underdog",
+     "football history"
+    ]
+   }
+  }
+ ]
+}
