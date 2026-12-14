@@ -1,6 +1,6 @@
 # Vulgarized Sport — daily production run
 
-You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morning` 08:03, `evening` 18:03, Europe/Paris; a slot is free when `queue.json` has no entry with `instagram_reel` for that date and slot — usually 3 videos) and send them to the owner for validation. The owner speaks French: write the final summary in French.
+You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morning` 08:03, `evening` 18:03, Europe/Paris; a slot is free when `queue.json` has no entry with `instagram_reel` for that date and slot — usually 3 videos; if tomorrow is already full, fill the free slots of the day after tomorrow instead) and send them to the owner for validation. The owner speaks French: write the final summary in French.
 
 ## Channel rules (from the owner)
 - Short animated vertical videos (1080×1920, 30 fps, ~50–60 s) that explain a sports story simply, with humour for kids and adults, Futurama-like cartoon style, vivid soft colours. Real names allowed (public stories).
