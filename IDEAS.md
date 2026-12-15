@@ -13,7 +13,7 @@ The daily production run reads this file when it chooses topics (PRODUCTION.md s
   - **Thailand and Muay Thai**.
   - Explain the **reasons** in each video, not only the results (the friend's angle): money (a way out of poverty, especially in Thailand), honour and tradition, "it's just normal here" (wrestling in every Dagestan village). Check each reason with sources.
 - **"Effort beats the body you were born with"**: athletes who broke the physical "requirements" of their sport.
-  - **Muggsy Bogues**, about 1.60 m, the shortest player in NBA history (check: years in the NBA, the Washington Bullets season next to Manute Bol, the tallest player, and his blocks / steals). Hook idea: "Is it possible to play in the NBA… at 1.60 m?"
+  - (made: `muggsy-bogues`, 15 Dec) **Muggsy Bogues**, about 1.60 m, the shortest player in NBA history (check: years in the NBA, the Washington Bullets season next to Manute Bol, the tallest player, and his blocks / steals). Hook idea: "Is it possible to play in the NBA… at 1.60 m?"
   - Other examples to check: Spud Webb (1.70 m, won the NBA Slam Dunk Contest).
 
 ## Done
