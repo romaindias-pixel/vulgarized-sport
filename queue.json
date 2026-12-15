@@ -685,7 +685,6 @@
    "date": "2026-12-15",
    "slot": "evening",
    "sport": "boxing",
-   "status": "pending",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -693,9 +692,25 @@
     "tiktok_reminder"
    ],
    "video": "videos/doumbe-jake-paul.mp4",
-   "story_video": "videos/doumbe-jake-paul.mp4",
+   "story_video": "videos/doumbe-jake-paul-story.mp4",
    "cover": "covers/doumbe-jake-paul.jpg",
-   "note": "In production: quick preview Doumbé vs Jake Paul (owner's request), replaces Muggsy tonight."
+   "note": "Owner's request (fight preview). Sources: DAZN, BuzzWebzine (Nov 2026), Nutrimuscle (Dec 2026). Stakes presented as analysis.",
+   "instagram_caption": "75 wins… and everything to lose against a YouTuber? 🥊 Cédric Doumbé vs Jake Paul, Dubai, December 24: the real stakes for both. Your prediction: Doumbé or Paul? 👇\n\n#cedricdoumbe #jakepaul #boxing #doumbe #mma",
+   "tiktok_caption": "75 wins… and everything to lose against a YouTuber? 🥊 Cédric Doumbé vs Jake Paul, Dubai, December 24: the real stakes for both. Your prediction: Doumbé or Paul? 👇 #cedricdoumbe #jakepaul #boxing #doumbe #fightnews",
+   "youtube": {
+    "title": "Doumbé vs Jake Paul: who really risks the most?",
+    "description": "75 wins… and everything to lose against a YouTuber? 🥊 Cédric Doumbé vs Jake Paul, Dubai, December 24: the real stakes for both. Your prediction: Doumbé or Paul? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#cedricdoumbe #jakepaul #boxing #doumbe #mma #shorts",
+    "tags": [
+     "cedric doumbe",
+     "jake paul",
+     "boxing",
+     "dubai",
+     "dazn",
+     "mvp",
+     "fight preview"
+    ]
+   },
+   "status": "pending"
   }
  ]
 }
