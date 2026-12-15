@@ -244,7 +244,7 @@
   },
   {
    "id": "maradona-1994",
-   "date": "2026-12-16",
+   "date": "2026-12-15",
    "slot": "evening",
    "sport": "football",
    "status": "approved",
@@ -394,8 +394,8 @@
   },
   {
    "id": "muhammad-ali",
-   "date": "2026-12-15",
-   "slot": "evening",
+   "date": "2026-12-16",
+   "slot": "night",
    "sport": "boxing",
    "platforms": [
     "instagram_reel",
@@ -427,7 +427,7 @@
   {
    "id": "gordie-howe",
    "date": "2026-12-16",
-   "slot": "night",
+   "slot": "morning",
    "sport": "hockey",
    "platforms": [
     "instagram_reel",
@@ -459,7 +459,7 @@
   {
    "id": "bradbury-2002",
    "date": "2026-12-16",
-   "slot": "morning",
+   "slot": "evening",
    "sport": "speedskating",
    "platforms": [
     "instagram_reel",
