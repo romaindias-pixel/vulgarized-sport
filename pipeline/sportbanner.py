@@ -21,6 +21,7 @@ SPORTS = {
     "golf": ("GOLF", hexc("3FAE5A"), hexc("2E8A45")),
     "hockey": ("ICE HOCKEY", hexc("3A86D9"), hexc("2867AE")),
     "speedskating": ("SPEED SKATING", hexc("23B5C9"), hexc("17899A")),
+    "triathlon": ("TRIATHLON", hexc("36B5E8"), hexc("1F8FC0")),
 }
 
 def icon(ctx, key):
@@ -147,6 +148,12 @@ def icon(ctx, key):
         for xx in (-18, 18):
             ctx.move_to(xx, 12); ctx.line_to(xx, 22); fs(ctx, None, lw=5)
         ctx.move_to(-38, 24); ctx.line_to(30, 24); ctx.curve_to(40, 24, 42, 18, 38, 14); fs(ctx, None, stroke=OUT, lw=6)
+
+    elif key == "triathlon":
+        ctx.move_to(-34, 22); ctx.curve_to(-24, 12, -14, 12, -4, 22); ctx.curve_to(6, 32, 16, 32, 26, 22); fs(ctx, None, stroke=C["white"], lw=6)
+        ellipse(ctx, -14, -12, 16, 16); fs(ctx, None, stroke=OUT, lw=6)
+        ellipse(ctx, 18, -12, 16, 16); fs(ctx, None, stroke=OUT, lw=6)
+        ctx.move_to(-14, -12); ctx.line_to(0, -30); ctx.line_to(18, -12); fs(ctx, None, stroke=OUT, lw=5)
 
 def sport_banner(ctx, x, y, key, s=1.0, rot=-0.03):
     name, col, shade = SPORTS[key]

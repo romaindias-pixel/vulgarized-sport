@@ -559,15 +559,30 @@
     "youtube",
     "tiktok_reminder"
    ],
-   "status": "pending",
    "id": "team-wez",
    "date": "2026-12-16",
    "slot": "evening",
    "sport": "triathlon",
    "video": "videos/team-wez.mp4",
-   "story_video": "videos/team-wez.mp4",
+   "story_video": "videos/team-wez-story.mp4",
    "cover": "covers/team-wez.jpg",
-   "note": "Planned (owner's idea: Valentin & Théo Francavilla)."
+   "note": "Owner's idea. Only verified facts (87 marathons and parents' athletic past not confirmed by sources). Sources: informations.handicap.fr (2017, 2019), Aleteia, La Sélection du Jour, Alpe d'Huez triathlon, Storylific podcast, Extia.",
+   "instagram_caption": "He finished an Ironman… towing his brother in a boat 🚣‍♂️❤️ Valentin and Théo, Team Wez: 3.8 km of swimming, 180 km of cycling and a marathon, together. Tag someone you'd do it for 👇\n\n#ironman #triathlon #brothers #teamwez #inclusion",
+   "tiktok_caption": "He finished an Ironman… towing his brother in a boat 🚣‍♂️❤️ Valentin and Théo, Team Wez: 3.8 km of swimming, 180 km of cycling and a marathon, together. Tag someone you'd do it for 👇 #ironman #triathlon #brothers #teamwez #motivation",
+   "youtube": {
+    "title": "He finished an Ironman towing his brother in a boat | Team Wez",
+    "description": "He finished an Ironman… towing his brother in a boat 🚣‍♂️❤️ Valentin and Théo, Team Wez: 3.8 km of swimming, 180 km of cycling and a marathon, together. Tag someone you'd do it for 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#ironman #triathlon #brothers #teamwez #inclusion #shorts",
+    "tags": [
+     "team wez",
+     "ironman",
+     "triathlon",
+     "brothers",
+     "ironman vichy",
+     "handisport",
+     "inclusion"
+    ]
+   },
+   "status": "pending"
   }
  ]
 }
