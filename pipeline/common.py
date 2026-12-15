@@ -99,6 +99,10 @@ def flag(ctx, kind, x, y, s=1.0, rot=0.0):
                 ctx.move_to(-150, -100 * sgn); ctx.line_to(150, 100 * sgn); setc(ctx, white); ctx.set_line_width(40); ctx.stroke()
                 ctx.move_to(-150, -100 * sgn); ctx.line_to(150, 100 * sgn); setc(ctx, red); ctx.set_line_width(14); ctx.stroke()
             _cross(ctx, white, 0, 64); _cross(ctx, red, 0, 36)
+        elif kind == "scotland":
+            setc(ctx, hexc("005EB8")); ctx.paint()
+            for sgn in (1, -1):
+                ctx.move_to(-150, -100 * sgn); ctx.line_to(150, 100 * sgn); setc(ctx, white); ctx.set_line_width(36); ctx.stroke()
         elif kind == "argentina":
             hz([C["cblue"], white, C["cblue"]])
             ctx.new_sub_path(); ctx.arc(0, 0, 22, 0, 2 * PI); fs(ctx, hexc("F6B40E"), stroke=hexc("85340A"), lw=4)

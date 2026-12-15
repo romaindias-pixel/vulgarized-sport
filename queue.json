@@ -365,7 +365,6 @@
    "date": "2026-12-15",
    "slot": "evening",
    "sport": "golf",
-   "status": "pending",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -373,9 +372,25 @@
     "tiktok_reminder"
    ],
    "video": "videos/van-de-velde-1999.mp4",
-   "story_video": "videos/van-de-velde-1999.mp4",
+   "story_video": "videos/van-de-velde-1999-story.mp4",
    "cover": "covers/van-de-velde-1999.jpg",
-   "note": "In production (replaces Derek Redmond)."
+   "note": "Replaces Derek Redmond (15 Dec evening). Sources: Wikipedia (1999 Open Championship, Jean van de Velde), theopen.com, CBS News, Sky Sports.",
+   "instagram_caption": "He needed a 6 to win… and ended up barefoot in a stream 🏌️‍♂️💦 Carnoustie 1999: one of the craziest collapses in sports history. What would you have done? 👇\n\n#golf #theopen #vandevelde #carnoustie #sportshistory",
+   "tiktok_caption": "He needed a 6 to win… and ended up barefoot in a stream 🏌️‍♂️💦 Carnoustie 1999: one of the craziest collapses in sports history. What would you have done? 👇 #golf #theopen #golftok #sportshistory #vandevelde",
+   "youtube": {
+    "title": "He needed a 6 to win… and walked into the water | Van de Velde, The Open 1999",
+    "description": "He needed a 6 to win… and ended up barefoot in a stream 🏌️‍♂️💦 Carnoustie 1999: one of the craziest collapses in sports history. What would you have done? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#golf #theopen #vandevelde #carnoustie #sportshistory #shorts",
+    "tags": [
+     "golf",
+     "jean van de velde",
+     "the open",
+     "carnoustie 1999",
+     "paul lawrie",
+     "golf collapse",
+     "sports history"
+    ]
+   },
+   "status": "pending"
   }
  ]
 }
