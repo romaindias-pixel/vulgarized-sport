@@ -324,6 +324,37 @@
      "football history"
     ]
    }
+  },
+  {
+   "id": "monti-1964",
+   "date": "2026-12-17",
+   "slot": "evening",
+   "sport": "bobsleigh",
+   "status": "pending",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/monti-1964.mp4",
+   "story_video": "videos/monti-1964-story.mp4",
+   "cover": "covers/monti-1964.jpg",
+   "instagram_caption": "He gave his rival a bolt… and lost Olympic gold 🛷❤️ Innsbruck 1964: Eugenio Monti, the kindest champion in Olympic history. Would you have done the same? 👇\n\n#bobsleigh #olympics #sportsmanship #fairplay #winterolympics",
+   "tiktok_caption": "He gave his rival a bolt… and lost Olympic gold 🛷❤️ Innsbruck 1964: Eugenio Monti, the kindest champion in Olympic history. Would you have done the same? 👇 #bobsleigh #olympics #sportsmanship #fairplay #sportstory",
+   "youtube": {
+    "title": "He gave his rival a bolt… and lost Olympic gold | Eugenio Monti",
+    "description": "He gave his rival a bolt… and lost Olympic gold 🛷❤️ Innsbruck 1964: Eugenio Monti, the kindest champion in Olympic history. Would you have done the same? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#bobsleigh #olympics #sportsmanship #fairplay #winterolympics #shorts",
+    "tags": [
+     "eugenio monti",
+     "bobsleigh",
+     "olympics",
+     "sportsmanship",
+     "fair play",
+     "innsbruck 1964"
+    ]
+   },
+   "note": "Longer format test (81 s)."
   }
  ]
 }

@@ -17,6 +17,7 @@ SPORTS = {
     "petanque": ("PETANQUE", hexc("D9A066"), hexc("B98048")),
     "equestrian": ("EQUESTRIAN", hexc("8B5E3C"), hexc("6B4529")),
     "rowing": ("ROWING", hexc("2B6CB0"), hexc("1F4F85")),
+    "bobsleigh": ("BOBSLEIGH", hexc("74B9FF"), hexc("4A90E2")),
 }
 
 def icon(ctx, key):
@@ -112,6 +113,14 @@ def icon(ctx, key):
             with at(ctx, 0, 0, 1.0, a):
                 rrect(ctx, -3, -36, 6, 50, 3); fs(ctx, C["brown"], lw=3)
                 ellipse(ctx, 0, 24, 9, 16); fs(ctx, C["yellow"], lw=4)
+
+    elif key == "bobsleigh":
+        ctx.move_to(-36, 20); ctx.line_to(30, 20); ctx.curve_to(40, 20, 44, 12, 38, 8); fs(ctx, None, stroke=OUT, lw=6)
+        for hx in (-16, 4):
+            ellipse(ctx, hx, -16, 9, 9); fs(ctx, C["yellow"], lw=4)
+        ctx.move_to(-36, 10); ctx.line_to(-36, -6); ctx.curve_to(-10, -10, 20, -12, 36, -2); ctx.curve_to(40, 4, 36, 10, 28, 10); ctx.close_path()
+        fs(ctx, C["red"], lw=5)
+        ctx.move_to(-30, 4); ctx.line_to(26, 4); fs(ctx, None, stroke=C["white"], lw=3)
 
 def sport_banner(ctx, x, y, key, s=1.0, rot=-0.03):
     name, col, shade = SPORTS[key]
