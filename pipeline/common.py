@@ -103,6 +103,21 @@ def flag(ctx, kind, x, y, s=1.0, rot=0.0):
             setc(ctx, hexc("005EB8")); ctx.paint()
             for sgn in (1, -1):
                 ctx.move_to(-150, -100 * sgn); ctx.line_to(150, 100 * sgn); setc(ctx, white); ctx.set_line_width(36); ctx.stroke()
+        elif kind == "australia":
+            setc(ctx, hexc("012169")); ctx.paint()
+            with at(ctx, -75, -50, 0.5):
+                for sgn in (1, -1):
+                    ctx.move_to(-150, -100 * sgn); ctx.line_to(150, 100 * sgn); setc(ctx, white); ctx.set_line_width(40); ctx.stroke()
+                    ctx.move_to(-150, -100 * sgn); ctx.line_to(150, 100 * sgn); setc(ctx, red); ctx.set_line_width(14); ctx.stroke()
+                _cross(ctx, white, 0, 64); _cross(ctx, red, 0, 36)
+            star(ctx, -75, 50, 30, 14, 7, -PI / 2); setc(ctx, white); ctx.fill()
+            for (sx_, sy_, r_) in ((75, 68, 16), (75, -62, 16), (30, -12, 15), (118, -24, 15), (95, 14, 8)):
+                star(ctx, sx_, sy_, r_, r_ * 0.45, 7 if r_ > 10 else 5, -PI / 2); setc(ctx, white); ctx.fill()
+        elif kind == "canada":
+            vt([hexc("D52B1E"), white, white, hexc("D52B1E")])
+            pts = [(0, -62), (10, -40), (26, -46), (20, -12), (44, -30), (40, -14), (58, -10), (46, 4), (52, 14), (14, 8), (6, 18), (6, 48), (-6, 48),
+                   (-6, 18), (-14, 8), (-52, 14), (-46, 4), (-58, -10), (-40, -14), (-44, -30), (-20, -12), (-26, -46), (-10, -40)]
+            poly(ctx, pts); setc(ctx, hexc("D52B1E")); ctx.fill()
         elif kind == "argentina":
             hz([C["cblue"], white, C["cblue"]])
             ctx.new_sub_path(); ctx.arc(0, 0, 22, 0, 2 * PI); fs(ctx, hexc("F6B40E"), stroke=hexc("85340A"), lw=4)

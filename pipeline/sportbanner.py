@@ -19,6 +19,8 @@ SPORTS = {
     "rowing": ("ROWING", hexc("2B6CB0"), hexc("1F4F85")),
     "bobsleigh": ("BOBSLEIGH", hexc("74B9FF"), hexc("4A90E2")),
     "golf": ("GOLF", hexc("3FAE5A"), hexc("2E8A45")),
+    "hockey": ("ICE HOCKEY", hexc("3A86D9"), hexc("2867AE")),
+    "speedskating": ("SPEED SKATING", hexc("23B5C9"), hexc("17899A")),
 }
 
 def icon(ctx, key):
@@ -128,6 +130,23 @@ def icon(ctx, key):
         poly(ctx, [(-6, -34), (30, -24), (-6, -12)]); fs(ctx, C["red"], lw=5)
         ellipse(ctx, 18, 22, 13, 13); fs(ctx, C["white"], lw=5)
         ctx.move_to(-34, 34); ctx.line_to(30, 34); fs(ctx, None, stroke=OUT, lw=6)
+
+    elif key == "hockey":
+        with at(ctx, 2, -2, 1.0, 0.45):
+            ctx.move_to(0, -38); ctx.line_to(0, 22); ctx.curve_to(0, 30, 4, 32, 12, 32); ctx.line_to(30, 32)
+            fs(ctx, None, stroke=OUT, lw=15)
+            ctx.move_to(0, -38); ctx.line_to(0, 22); ctx.curve_to(0, 30, 4, 32, 12, 32); ctx.line_to(30, 32)
+            fs(ctx, None, stroke=C["tan"] if "tan" in C else hexc("D9A066"), lw=7)
+            rrect(ctx, -5, 0, 10, 14, 2); setc(ctx, C["white"]); ctx.fill()
+        ellipse(ctx, -18, 24, 15, 7); fs(ctx, OUT, None)
+        ellipse(ctx, -18, 20, 15, 7); fs(ctx, C["black"], stroke=OUT, lw=3)
+    elif key == "speedskating":
+        ctx.move_to(-26, -30); ctx.line_to(-4, -30); ctx.line_to(-2, -6); ctx.curve_to(16, -4, 30, 2, 30, 12)
+        ctx.line_to(-28, 12); ctx.close_path(); fs(ctx, C["red"], lw=5)
+        ctx.move_to(-24, -18); ctx.line_to(-6, -18); fs(ctx, None, stroke=C["white"], lw=4)
+        for xx in (-18, 18):
+            ctx.move_to(xx, 12); ctx.line_to(xx, 22); fs(ctx, None, lw=5)
+        ctx.move_to(-38, 24); ctx.line_to(30, 24); ctx.curve_to(40, 24, 42, 18, 38, 14); fs(ctx, None, stroke=OUT, lw=6)
 
 def sport_banner(ctx, x, y, key, s=1.0, rot=-0.03):
     name, col, shade = SPORTS[key]
