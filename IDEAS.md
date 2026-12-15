@@ -19,6 +19,7 @@ The daily production run reads this file when it chooses topics (PRODUCTION.md s
 - **The impostor who played in the Premier League** (friend's memory: a man with no real experience who got into English top-flight football with a fake website and doctored interviews/reports of other players). Identify the real story first: probably **Ali Dia** (Southampton 1996, signed after a phone call from someone pretending to be George Weah), or **Carlos Kaiser** (Brazil, a whole fake career). Use only what sources confirm.
 - **Kobe Bryant** (tribute): his life and the helicopter crash of 26 January 2020 in which he died with his daughter Gianna (it was a helicopter, not a plane). Respectful tone only, no sensationalism.
 - **When the career ends**: athletes who struggle to reinvent themselves after retiring, some with depression. Sensitive: rely on what athletes said publicly in serious sources, respectful tone, no diagnosis guessing, and add a line about asking for help.
+- **The Chinese basketball player "made" by the state** (friend's memory: both parents very tall, raised from childhood to play basketball, "a project of the Chinese government"). Probably **Yao Ming** (parents both national-team players; the book "Operation Yao Ming" by Brook Larmer); also check **Zhang Ziyu** (very tall teenage player, parents basketball players). The friend also said he was given substances to grow: do NOT use that unless serious sources confirm it (it could be defamatory).
 
 ## Done
 
