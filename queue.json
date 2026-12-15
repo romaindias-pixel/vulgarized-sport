@@ -496,8 +496,8 @@
     "tiktok_reminder"
    ],
    "id": "muggsy-bogues",
-   "date": "2026-12-15",
-   "slot": "evening",
+   "date": "2026-12-17",
+   "slot": "night",
    "sport": "basketball",
    "video": "videos/muggsy-bogues.mp4",
    "story_video": "videos/muggsy-bogues-story.mp4",
@@ -650,7 +650,7 @@
   },
   {
    "id": "spud-webb",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "slot": "night",
    "sport": "basketball",
    "status": "pending",
@@ -678,7 +678,24 @@
      "basketball"
     ]
    },
-   "note": "Owner's friend's idea (effort beats the body). Sources: Wikipedia, History.com, Sports Illustrated, Andscape, Yahoo Sports."
+   "note": "Owner's friend's idea (effort beats the body). Sources: Wikipedia, History.com, Sports Illustrated, Andscape, Yahoo Sports. Moved to 18 Dec (owner put Muggsy in its slot); still to validate."
+  },
+  {
+   "id": "doumbe-jake-paul",
+   "date": "2026-12-15",
+   "slot": "evening",
+   "sport": "boxing",
+   "status": "pending",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/doumbe-jake-paul.mp4",
+   "story_video": "videos/doumbe-jake-paul.mp4",
+   "cover": "covers/doumbe-jake-paul.jpg",
+   "note": "In production: quick preview Doumbé vs Jake Paul (owner's request), replaces Muggsy tonight."
   }
  ]
 }
