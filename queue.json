@@ -247,7 +247,7 @@
    "date": "2026-12-15",
    "slot": "evening",
    "sport": "football",
-   "status": "approved",
+   "status": "rejected",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -270,7 +270,7 @@
      "argentina"
     ]
    },
-   "note": "On TikTok, post it with 'Reply with video' on Z's comment under the Armstrong video."
+   "note": "Skipped by the owner on 15 Dec: prefers the new ideas (IDEAS.md)."
   },
   {
    "id": "lance-armstrong",
@@ -374,7 +374,7 @@
    "video": "videos/van-de-velde-1999.mp4",
    "story_video": "videos/van-de-velde-1999-story.mp4",
    "cover": "covers/van-de-velde-1999.jpg",
-   "note": "Replaces Derek Redmond (15 Dec evening). Sources: Wikipedia (1999 Open Championship, Jean van de Velde), theopen.com, CBS News, Sky Sports.",
+   "note": "Skipped by the owner on 15 Dec: prefers the new ideas (IDEAS.md).",
    "instagram_caption": "He needed a 6 to win… and ended up barefoot in a stream 🏌️‍♂️💦 Carnoustie 1999: one of the craziest collapses in sports history. What would you have done? 👇\n\n#golf #theopen #vandevelde #carnoustie #sportshistory",
    "tiktok_caption": "He needed a 6 to win… and ended up barefoot in a stream 🏌️‍♂️💦 Carnoustie 1999: one of the craziest collapses in sports history. What would you have done? 👇 #golf #theopen #golftok #sportshistory #vandevelde",
    "youtube": {
@@ -390,7 +390,7 @@
      "sports history"
     ]
    },
-   "status": "pending"
+   "status": "rejected"
   },
   {
    "id": "muhammad-ali",
@@ -438,7 +438,7 @@
    "video": "videos/gordie-howe.mp4",
    "story_video": "videos/gordie-howe-story.mp4",
    "cover": "covers/gordie-howe.jpg",
-   "note": "Replaces USA-USSR 1972 (16 Dec night, US-friendly). Related to the best performer (Tuilagi family): a father playing with his sons. Sources: NHL.com (x2), The Hockey News, CBS Sports, Maclean's, Sports Illustrated (1974).",
+   "note": "Skipped by the owner on 15 Dec: prefers the new ideas (IDEAS.md).",
    "instagram_caption": "Is it possible to play pro hockey… in six different decades? 🏒👴 Gordie Howe came back at 45 to play with his sons, played all 80 NHL games at 51… and skated one last shift at 69. Which story should we tell next? 👇\n\n#gordiehowe #hockey #nhl #mrhockey #sportshistory",
    "tiktok_caption": "Is it possible to play pro hockey… in six different decades? 🏒👴 Gordie Howe came back at 45 to play with his sons, played all 80 NHL games at 51… and skated one last shift at 69. Which story should we tell next? 👇 #gordiehowe #hockey #hockeytok #nhl #sportshistory",
    "youtube": {
@@ -454,7 +454,7 @@
      "sports history"
     ]
    },
-   "status": "approved"
+   "status": "rejected"
   },
   {
    "id": "bradbury-2002",
@@ -470,7 +470,7 @@
    "video": "videos/bradbury-2002.mp4",
    "story_video": "videos/bradbury-2002-story.mp4",
    "cover": "covers/bradbury-2002.jpg",
-   "note": "Replaces Crashgate (16 Dec morning, Australia-friendly). Sources: Wikipedia (Steven Bradbury; 2002 men's 1000 m), olympics.com (x2), NBC Sports, The Guardian (Australian National Dictionary).",
+   "note": "Skipped by the owner on 15 Dec: prefers the new ideas (IDEAS.md).",
    "instagram_caption": "Is it possible to win Olympic gold… while skating in last place? ⛸️🥇 Salt Lake City 2002: Steven Bradbury, Australia's first Winter Olympic champion, and the craziest final ever. Which story should we tell next? 👇\n\n#stevenbradbury #speedskating #olympics #australia #sportshistory",
    "tiktok_caption": "Is it possible to win Olympic gold… while skating in last place? ⛸️🥇 Salt Lake City 2002: Steven Bradbury, Australia's first Winter Olympic champion, and the craziest final ever. Which story should we tell next? 👇 #stevenbradbury #shorttrack #olympics #australia #sportstiktok",
    "youtube": {
@@ -486,7 +486,58 @@
      "sports history"
     ]
    },
-   "status": "approved"
+   "status": "rejected"
+  },
+  {
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "status": "pending",
+   "id": "muggsy-bogues",
+   "date": "2026-12-15",
+   "slot": "evening",
+   "sport": "basketball",
+   "video": "videos/muggsy-bogues.mp4",
+   "story_video": "videos/muggsy-bogues.mp4",
+   "cover": "covers/muggsy-bogues.jpg",
+   "note": "In production (owner's idea: 1.60 m in the NBA)."
+  },
+  {
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "status": "pending",
+   "id": "kenya-running",
+   "date": "2026-12-16",
+   "slot": "morning",
+   "sport": "athletics",
+   "video": "videos/kenya-running.mp4",
+   "story_video": "videos/kenya-running.mp4",
+   "cover": "covers/kenya-running.jpg",
+   "note": "Planned (owner's idea: why Kenya dominates distance running)."
+  },
+  {
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "status": "pending",
+   "id": "team-wez",
+   "date": "2026-12-16",
+   "slot": "evening",
+   "sport": "triathlon",
+   "video": "videos/team-wez.mp4",
+   "story_video": "videos/team-wez.mp4",
+   "cover": "covers/team-wez.jpg",
+   "note": "Planned (owner's idea: Valentin & Théo Francavilla)."
   }
  ]
 }
