@@ -22,6 +22,8 @@ SPORTS = {
     "hockey": ("ICE HOCKEY", hexc("3A86D9"), hexc("2867AE")),
     "speedskating": ("SPEED SKATING", hexc("23B5C9"), hexc("17899A")),
     "triathlon": ("TRIATHLON", hexc("36B5E8"), hexc("1F8FC0")),
+    "mma": ("MMA", hexc("D64545"), hexc("A83232")),
+    "muaythai": ("MUAY THAI", hexc("E07B22"), hexc("B8611A")),
 }
 
 def icon(ctx, key):
@@ -154,6 +156,11 @@ def icon(ctx, key):
         ellipse(ctx, -14, -12, 16, 16); fs(ctx, None, stroke=OUT, lw=6)
         ellipse(ctx, 18, -12, 16, 16); fs(ctx, None, stroke=OUT, lw=6)
         ctx.move_to(-14, -12); ctx.line_to(0, -30); ctx.line_to(18, -12); fs(ctx, None, stroke=OUT, lw=5)
+
+    elif key in ("mma", "muaythai"):
+        rrect(ctx, -26, -30, 52, 50, 16); fs(ctx, C["red"] if key == "mma" else C["white"], lw=6)
+        rrect(ctx, -22, 16, 44, 22, 6); fs(ctx, C["white"] if key == "mma" else C["red"], lw=5)
+        ctx.move_to(-26, -4); ctx.line_to(26, -4); fs(ctx, None, stroke=OUT, lw=4)
 
 def sport_banner(ctx, x, y, key, s=1.0, rot=-0.03):
     name, col, shade = SPORTS[key]
