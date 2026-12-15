@@ -24,6 +24,7 @@ You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morn
 
 ## 3. Choose the 3 topics
 - Read `queue.json` (already done/planned topics: do not repeat them).
+- Read `IDEAS.md`: the owner's ideas come first (at least one per day when one fits); move an idea to « Done » when you make it.
 - Windsor.ai MCP: stats of the last 30 days on Instagram and TikTok (and YouTube if connected): views, likes, comments, shares, watch time; which sport/topic and which slot did best. Read recent comments for requests.
 - For each candidate, write the hook question first and keep only the stories whose hook is truly « wow ». Entries with `"status": "rejected"` show what the owner did not like (e.g. `monti-1964`: too mild).
 - Pick 3 topics/sports, assign one per slot (US-friendly topic for `night`, Australia-friendly for `morning`, UK/Europe-friendly for `evening` when it fits).
