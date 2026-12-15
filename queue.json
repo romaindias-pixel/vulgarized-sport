@@ -528,7 +528,7 @@
     "tiktok_reminder"
    ],
    "id": "kenya-running",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "slot": "morning",
    "sport": "athletics",
    "video": "videos/kenya-running.mp4",
@@ -618,7 +618,7 @@
   },
   {
    "id": "thailand-muaythai",
-   "date": "2026-12-17",
+   "date": "2026-12-16",
    "slot": "morning",
    "sport": "muaythai",
    "status": "pending",
@@ -629,7 +629,7 @@
     "tiktok_reminder"
    ],
    "video": "videos/thailand-muaythai.mp4",
-   "story_video": "videos/thailand-muaythai.mp4",
+   "story_video": "videos/thailand-muaythai-story.mp4",
    "cover": "covers/thailand-muaythai.jpg",
    "instagram_caption": "7 years old… and already his family's breadwinner 🥊🇹🇭 In Thailand's poorest region, Muay Thai is a way out of poverty. But at what price? Tell us what you think 👇\n\n#muaythai #thailand #boxing #fightlife #sportshistory",
    "tiktok_caption": "7 years old… and already his family's breadwinner 🥊🇹🇭 In Thailand's poorest region, Muay Thai is a way out of poverty. But at what price? Tell us what you think 👇 #muaythai #thailand #boxing #fightlife #sportstory",
@@ -646,7 +646,7 @@
      "sports"
     ]
    },
-   "note": "Owner's friend's idea (sport factories, money angle). Sensitive: told neutrally with the debate. Sources: NPR (2013), Siam Fight Mag (2020), ThaiBoxingPros (2026). Saenchai's 345 fights comes from Siam Fight Mag only."
+   "note": "Owner's friend's idea (sport factories, money angle). Sensitive: told neutrally with the debate. Sources: NPR (2013), Siam Fight Mag (2020), ThaiBoxingPros (2026). Saenchai's 345 fights comes from Siam Fight Mag only. Added foreign legends on the owner's request: Ramon Dekkers (NL), Jean-Charles Skarbowsky (FR), the Boughanem brothers (BE) (Wikipedia, Bangkok Post, asianmma, DH)."
   },
   {
    "id": "spud-webb",
