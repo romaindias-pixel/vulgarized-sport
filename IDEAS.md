@@ -15,6 +15,7 @@ The daily production run reads this file when it chooses topics (PRODUCTION.md s
 - **"Effort beats the body you were born with"**: athletes who broke the physical "requirements" of their sport.
   - (made: `muggsy-bogues`, 15 Dec) **Muggsy Bogues**, about 1.60 m, the shortest player in NBA history (check: years in the NBA, the Washington Bullets season next to Manute Bol, the tallest player, and his blocks / steals). Hook idea: "Is it possible to play in the NBA… at 1.60 m?"
   - Other examples to check: Spud Webb (1.70 m, won the NBA Slam Dunk Contest).
+- **Series "The perfect body for…"** (idea from the owner's friend): for each sport, the physical traits that give an edge and why. Examples he gave, all to check with sports-science sources before use: marathon runners (long legs, light and lean), sprinters (powerful lower body, explosive), wrestlers (strong back), weightlifting / powerlifting (limb and femur length decide which lift suits you, e.g. long arms help the deadlift, short arms the bench press). Possible hook: "Were you born for the marathon… or for the sprint?" Could end with "which sport is your body made for? 👇" to drive comments. Can pair with the "effort beats the body" videos (Muggsy Bogues) as the counterpoint.
 
 ## Done
 
