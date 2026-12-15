@@ -527,15 +527,30 @@
     "youtube",
     "tiktok_reminder"
    ],
-   "status": "pending",
    "id": "kenya-running",
    "date": "2026-12-16",
    "slot": "morning",
    "sport": "athletics",
    "video": "videos/kenya-running.mp4",
-   "story_video": "videos/kenya-running.mp4",
+   "story_video": "videos/kenya-running-story.mp4",
    "cover": "covers/kenya-running.jpg",
-   "note": "Planned (owner's idea: why Kenya dominates distance running)."
+   "note": "Owner's idea (sport factories). Sources: NPR (Epstein), World Athletics, Yahoo Sports, Scientific American, ASU Global Sport Matters.",
+   "instagram_caption": "One small tribe… more sub-2:10 marathon runners in ONE month than the USA in its whole history 🏃🏾‍♂️🇰🇪 Altitude, childhood, culture… and hunger. Which country should we explain next? 👇\n\n#running #marathon #kenya #iten #sportshistory",
+   "tiktok_caption": "One small tribe… more sub-2:10 marathon runners in ONE month than the USA in its whole history 🏃🏾‍♂️🇰🇪 Altitude, childhood, culture… and hunger. Which country should we explain next? 👇 #running #marathon #kenya #runtok #sportshistory",
+   "youtube": {
+    "title": "Why do Kenyans win every marathon? The Kalenjin explained",
+    "description": "One small tribe… more sub-2:10 marathon runners in ONE month than the USA in its whole history 🏃🏾‍♂️🇰🇪 Altitude, childhood, culture… and hunger. Which country should we explain next? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#running #marathon #kenya #iten #sportshistory #shorts",
+    "tags": [
+     "kenya",
+     "marathon",
+     "kalenjin",
+     "iten",
+     "kip keino",
+     "distance running",
+     "sports science"
+    ]
+   },
+   "status": "pending"
   },
   {
    "platforms": [

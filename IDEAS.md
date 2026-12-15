@@ -9,7 +9,7 @@ The daily production run reads this file when it chooses topics (PRODUCTION.md s
   - Sources: informations.handicap.fr (2017, 2019), aleteia.org (2019), laselectiondujour.com, alpetriathlon.com "Legendary people: Team Wez" (2022), storylific.com podcast, extia-group.com (2024), allodocteurs.fr (2015).
 - **"Sport factories": how a whole region or country dominates one sport** (idea from a friend of the owner). One video per place:
   - **Dagestan (Russia) and MMA / UFC, wrestling**: Khabib Nurmagomedov, Islam Makhachev and others. Check the real population (the friend said "6 million", probably wrong) and the real share of UFC champions / ranked fighters (he said "30%", unverified). Note: it is Dagestan, not Azerbaijan (the voice-message transcription was wrong). Hook idea: "Is it possible for a region of about 3 million people… to rule the UFC?"
-  - **Kenya and distance running** (Kalenjin runners, Iten).
+  - (made: `kenya-running`, 15 Dec) **Kenya and distance running** (Kalenjin runners, Iten).
   - **Thailand and Muay Thai**.
   - Explain the **reasons** in each video, not only the results (the friend's angle): money (a way out of poverty, especially in Thailand), honour and tradition, "it's just normal here" (wrestling in every Dagestan village). Check each reason with sources.
 - **"Effort beats the body you were born with"**: athletes who broke the physical "requirements" of their sport.
