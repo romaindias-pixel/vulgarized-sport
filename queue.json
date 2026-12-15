@@ -615,6 +615,38 @@
     ]
    },
    "note": "Owner's friend's idea (sport factories). Sources: Wikipedia (Wrestling in Dagestan, Khabib, Abdulmanap, Makhachev), Main Card Media (2026), CBS Sports (2020), beIN Sports (2025). The friend's '30%' figure was not used (no source)."
+  },
+  {
+   "id": "thailand-muaythai",
+   "date": "2026-12-17",
+   "slot": "morning",
+   "sport": "muaythai",
+   "status": "pending",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/thailand-muaythai.mp4",
+   "story_video": "videos/thailand-muaythai.mp4",
+   "cover": "covers/thailand-muaythai.jpg",
+   "instagram_caption": "7 years old… and already his family's breadwinner 🥊🇹🇭 In Thailand's poorest region, Muay Thai is a way out of poverty. But at what price? Tell us what you think 👇\n\n#muaythai #thailand #boxing #fightlife #sportshistory",
+   "tiktok_caption": "7 years old… and already his family's breadwinner 🥊🇹🇭 In Thailand's poorest region, Muay Thai is a way out of poverty. But at what price? Tell us what you think 👇 #muaythai #thailand #boxing #fightlife #sportstory",
+   "youtube": {
+    "title": "7 years old and feeding his family: Muay Thai in Thailand",
+    "description": "7 years old… and already his family's breadwinner 🥊🇹🇭 In Thailand's poorest region, Muay Thai is a way out of poverty. But at what price? Tell us what you think 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#muaythai #thailand #boxing #fightlife #sportshistory #shorts",
+    "tags": [
+     "muay thai",
+     "thailand",
+     "isan",
+     "saenchai",
+     "thai boxing",
+     "child fighters",
+     "sports"
+    ]
+   },
+   "note": "Owner's friend's idea (sport factories, money angle). Sensitive: told neutrally with the debate. Sources: NPR (2013), Siam Fight Mag (2020), ThaiBoxingPros (2026). Saenchai's 345 fights comes from Siam Fight Mag only."
   }
  ]
 }

@@ -10,7 +10,7 @@ The daily production run reads this file when it chooses topics (PRODUCTION.md s
 - **"Sport factories": how a whole region or country dominates one sport** (idea from a friend of the owner). One video per place:
   - (made: `dagestan-ufc`, 15 Dec) **Dagestan (Russia) and MMA / UFC, wrestling**: Khabib Nurmagomedov, Islam Makhachev and others. Check the real population (the friend said "6 million", probably wrong) and the real share of UFC champions / ranked fighters (he said "30%", unverified). Note: it is Dagestan, not Azerbaijan (the voice-message transcription was wrong). Hook idea: "Is it possible for a region of about 3 million people… to rule the UFC?"
   - (made: `kenya-running`, 15 Dec) **Kenya and distance running** (Kalenjin runners, Iten).
-  - **Thailand and Muay Thai**.
+  - (made: `thailand-muaythai`, 15 Dec) **Thailand and Muay Thai**.
   - Explain the **reasons** in each video, not only the results (the friend's angle): money (a way out of poverty, especially in Thailand), honour and tradition, "it's just normal here" (wrestling in every Dagestan village). Check each reason with sources.
 - **"Effort beats the body you were born with"**: athletes who broke the physical "requirements" of their sport.
   - (made: `muggsy-bogues`, 15 Dec) **Muggsy Bogues**, about 1.60 m, the shortest player in NBA history (check: years in the NBA, the Washington Bullets season next to Manute Bol, the tallest player, and his blocks / steals). Hook idea: "Is it possible to play in the NBA… at 1.60 m?"
