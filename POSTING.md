@@ -20,7 +20,12 @@ Media URLs: for a path like `videos/x.mp4`, try each prefix of `base_urls` in or
 - **instagram_reel**: duplicate check with `get_data` (instagram; fields `media_id, timestamp, media_caption, media_product_type`; `date_preset: last_7dT`): skip if a reel caption starts with the same first 40 characters. Otherwise `instagram_create_video_post` with `video_url`, `caption = instagram_caption`, `cover_url` = the post's `cover` URL, `is_ai_generated: true`, `share_to_feed: true`.
 - **instagram_story**: `instagram_create_story` with `video_url` = the `story_video` URL (max 60 s). Post the story only once per entry (if the reel was skipped as a duplicate, also skip the story).
 - **youtube**: only if the youtube connector has an account. Duplicate check with `get_data` on youtube (call `get_fields` first; use the video title field) for the last 30 days: skip if the title is already there. Otherwise `youtube_upload_video` with `title` = youtube.title (add " #shorts" if it stays ≤ 100 characters), `description`, `tags`, `made_for_kids: false`, `privacy_status: "public"`, `category_id: "17"`. If YouTube is not connected, say so in the summary (the owner must connect it in Windsor).
-- **tiktok_reminder**: Windsor cannot post to TikTok for now (TikTok only accepts video links from domains verified by Windsor). Put in the summary: « À poster sur TikTok maintenant », the video link, the `tiktok_caption` to copy, and the post's `note` if any. Remind to tick the AI-generated content label.
+- **tiktok_reminder** (TikTok): try automatic posting first, then fall back to the manual reminder.
+  - Only for entries of the **current slot** (no catch-up on TikTok: the owner may have posted older ones by hand).
+  - Duplicate check: `get_data` on tiktok_organic (fields `video_id, video_caption, video_create_datetime`, `date_preset: last_7dT`): skip if a caption starts with the same first 40 characters as `tiktok_caption`.
+  - `tiktok_organic_create_video_post` with `account` = `accounts.tiktok`, `video_url` = the video URL (same base_urls rule; if TikTok refuses the URL, try the other prefix once, then stop), `caption` = `tiktok_caption`.
+  - If it works: in the summary « Posté automatiquement sur TikTok » with the link, and tell the owner that Windsor cannot set TikTok's « contenu généré par IA » label: turn it on in the app if TikTok allows it after posting.
+  - If TikTok refuses (usually because the video URL is not verified for Windsor's TikTok app, support requests 73318701 / 73318846 are pending): put in the summary « À poster sur TikTok maintenant », the video link, the `tiktok_caption` to copy, the post's `note` if any, the error in one short line, and remind to tick the AI-generated content label.
 
 ## 4. Comment moderation (every run)
 - Instagram: `get_data` fields `comment_id, comment_text, comment_username, comment_timestamp` (last_7dT). TikTok: `comment_id, comment_text, comment_username, comment_video_id, comment_visibility` (last_30dT).
@@ -31,4 +36,4 @@ Media URLs: for a path like `videos/x.mp4`, try each prefix of `base_urls` in or
 Last 10 posts on Instagram (`media_views`, `media_total_like_count`, `media_total_comments_count`) and TikTok (`video_views_count`, `video_likes`, `video_comments`, `video_shares`). Name the top performer and the sport.
 
 ## 6. Final summary (in French)
-What was posted (with links), the TikTok action to do (link + caption), comments hidden, comment requests, top 3 stats, errors. Keep it short.
+What was posted (with links), TikTok (posted automatically, or the action to do by hand: link + caption), comments hidden, comment requests, top 3 stats, errors. Keep it short.
