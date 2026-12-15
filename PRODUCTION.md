@@ -1,16 +1,16 @@
 # Vulgarized Sport — daily production run
 
-You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morning` 08:03, `evening` 18:03, Europe/Paris; a slot is free when `queue.json` has no entry with `instagram_reel` for that date and slot — usually 3 videos; if tomorrow is already full, fill the free slots of the day after tomorrow instead) and send them to the owner for validation. The owner speaks French: write the final summary in French.
+You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morning` 08:03, `evening` 18:03, Europe/Paris; a slot is free when `queue.json` has no entry with `instagram_reel` for that date and slot, ignoring entries with `"status": "rejected"` — usually 3 videos; if tomorrow is already full, fill the free slots of the day after tomorrow instead) and send them to the owner for validation. The owner speaks French: write the final summary in French.
 
 ## Channel rules (from the owner)
 - Short animated vertical videos (1080×1920, 30 fps, ~50–60 s) that explain a sports story simply, with humour for kids and adults, Futurama-like cartoon style, vivid soft colours. Real names allowed (public stories).
 - English voice-over (Kokoro `af_heart`, natural news-journalist tone), TikTok-style English captions animated word by word + small French translation line.
-- **Always start with a striking hook question** as the first spoken line, e.g. "Is it possible to be a 7-time champion… with zero wins?".
+- **Retention first.** The first question must make the viewer think « WOW, what happened?! »: something that sounds impossible, out of the ordinary, e.g. "Is it possible to finish a marathon… 54 years after starting it?" or "Is it possible to lose a football match 149–0… on purpose?". If the hook could describe an ordinary match or career, pick another story. Then tell it fast, with a twist every ~10 s, and keep the payoff for the end.
 - **Right after the hook question**, a quick follow call-to-action: voice "Follow us for more crazy sports stories!" with a small FOLLOW card at the top of the screen, then straight into the story. `make_voice.py` adds it automatically at the end of line 0 (text in `pipeline/follow.py`) and `make_draw_frame` draws the card: do not write it in `script_data.py`, and keep the top of scene 1 (y ≈ 250–470) free of key info while it is on screen.
 - No channel logo in the videos. End with the "Which story next?" end card, then the **thank-you page for the newest followers** (scene 7): in `script_data.py` add `from follow import thanks_line` and `LINES.append(thanks_line(7))` as the last line, and in `scenes.py` `def scene7(ctx, t): thanks_page(ctx, t, len(TL_LINES) - 1, BOUND[7])`. The names come from `followers.json` (see below). The old `follow_page` is no longer used at the end.
 - Total length: aim for ≤ 60 s including the call-to-action (~2 s) and the thank-you (~5 s), so ~12 lines / ~140 words for the story itself.
 - 3 videos per day = **3 different sports**, and not the same 3 sports as the day before. Vary widely: archery, powerlifting, pétanque, equestrian, rowing, rugby, football, tennis, F1, athletics, boxing, swimming, cycling, basketball, weightlifting, and more (add a sport to `sportbanner.py` when needed).
-- Topics: scandals, injustices, records, touching or funny stories. No politics, no polemics ("pas de vagues"). Check every fact with at least 2 reliable sources (web search) and keep only what they support.
+- Topics: **crazy, improbable stories with twists** (rebondissements): absurd results, impossible comebacks, unbelievable cheats, bizarre accidents, unlikely heroes. Not only the Olympics: pro, amateur and non-professional sport are all welcome (local leagues, ultra races, village tournaments, weird records), as long as reliable sources tell the story. A story that is merely nice or sporting (e.g. a fair-play gesture) is not enough on its own: it needs a « no way! » moment. No politics, no polemics ("pas de vagues"). Check every fact with at least 2 reliable sources (web search) and keep only what they support; amateur stories need solid press coverage.
 - If a video clearly performs better than the others, make one of the 3 a related or similar topic. If a comment asks for a specific athlete or story, make one of the 3 a reply video to it (show the comment as a card at the start, like `examples/f`, and thank the commenter at the end).
 
 ## 1. Setup
@@ -20,11 +20,12 @@ You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morn
 ## 2. Newest followers (for the thank-you page)
 - Instagram and TikTok do not give follower names through their APIs (Windsor only has counts), so `followers.json` at the repo root holds the 3 newest followers per platform, newest first, as given by the owner: `{"handle": "name", "say": "how the voice pronounces it"}` (check `say` with `k.tokenizer.phonemize`). An empty platform list is skipped; if both are empty, the line becomes a general thanks.
 - If the Claude in Chrome tools are in the session, you may read the newest followers from the followers list of @vulgarized.sport on instagram.com and tiktok.com and update the file.
-- In the validation message (step 5), show the names used and ask the owner for the newest ones (a screenshot of the followers list is enough). When they send new names: update `followers.json`, rebuild the videos not yet posted (`python3 make_voice.py`, `python3 ../../pipeline/mkaudio.py .`, `python3 make_audio.py`, `build.sh`), copy, push.
+- In the validation message (step 6), show the names used and ask the owner for the newest ones (a screenshot of the followers list is enough). When they send new names: update `followers.json`, rebuild the videos not yet posted (`python3 make_voice.py`, `python3 ../../pipeline/mkaudio.py .`, `python3 make_audio.py`, `build.sh`), copy, push.
 
 ## 3. Choose the 3 topics
 - Read `queue.json` (already done/planned topics: do not repeat them).
 - Windsor.ai MCP: stats of the last 30 days on Instagram and TikTok (and YouTube if connected): views, likes, comments, shares, watch time; which sport/topic and which slot did best. Read recent comments for requests.
+- For each candidate, write the hook question first and keep only the stories whose hook is truly « wow ». Entries with `"status": "rejected"` show what the owner did not like (e.g. `monti-1964`: too mild).
 - Pick 3 topics/sports, assign one per slot (US-friendly topic for `night`, Australia-friendly for `morning`, UK/Europe-friendly for `evening` when it fits).
 
 ## 4. Make each video (follow the examples closely)

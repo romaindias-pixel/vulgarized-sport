@@ -330,7 +330,7 @@
    "date": "2026-12-17",
    "slot": "evening",
    "sport": "bobsleigh",
-   "status": "pending",
+   "status": "rejected",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -354,7 +354,7 @@
      "innsbruck 1964"
     ]
    },
-   "note": "Longer format test (84 s)."
+   "note": "Rejected by the owner (15 Dec): story too mild, not « wow » enough."
   }
  ]
 }
