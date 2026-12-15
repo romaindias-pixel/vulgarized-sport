@@ -397,7 +397,6 @@
    "date": "2026-12-15",
    "slot": "evening",
    "sport": "boxing",
-   "status": "pending",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -407,7 +406,23 @@
    "video": "videos/muhammad-ali.mp4",
    "story_video": "videos/muhammad-ali-story.mp4",
    "cover": "covers/muhammad-ali.jpg",
-   "note": "In production: long format, Ali's life from the stolen bike to Parkinson's (asked by the owner, replaces Van de Velde tonight)."
+   "note": "Long format (2 min), asked by the owner; replaces Van de Velde tonight. Story = first 59.5 s. Sources: history.com, olympics.com, SI, AP fight history (NBC DFW), CBS News, Ali Center, Deseret (AP 1996).",
+   "instagram_caption": "His bike got stolen at 12… and he became the greatest boxer ever 🥊🚲 The full story of Muhammad Ali: Olympic gold, Liston, the ban, Zaire, Manila… and the Atlanta flame. Who should we tell next? 👇\n\n#muhammadali #boxing #thegreatest #sportshistory #legend",
+   "tiktok_caption": "His bike got stolen at 12… and he became the greatest boxer ever 🥊🚲 The full story of Muhammad Ali: Olympic gold, Liston, the ban, Zaire, Manila… and the Atlanta flame. Who should we tell next? 👇 #muhammadali #boxing #boxingtok #sportshistory #thegreatest",
+   "youtube": {
+    "title": "His bike got stolen… and he became The Greatest | Muhammad Ali's story",
+    "description": "His bike got stolen at 12… and he became the greatest boxer ever 🥊🚲 The full story of Muhammad Ali: Olympic gold, Liston, the ban, Zaire, Manila… and the Atlanta flame. Who should we tell next? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#muhammadali #boxing #thegreatest #sportshistory #legend #shorts",
+    "tags": [
+     "muhammad ali",
+     "boxing",
+     "the greatest",
+     "cassius clay",
+     "rumble in the jungle",
+     "thrilla in manila",
+     "sports history"
+    ]
+   },
+   "status": "pending"
   }
  ]
 }
