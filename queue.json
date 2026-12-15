@@ -391,6 +391,23 @@
     ]
    },
    "status": "pending"
+  },
+  {
+   "id": "muhammad-ali",
+   "date": "2026-12-15",
+   "slot": "evening",
+   "sport": "boxing",
+   "status": "pending",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/muhammad-ali.mp4",
+   "story_video": "videos/muhammad-ali-story.mp4",
+   "cover": "covers/muhammad-ali.jpg",
+   "note": "In production: long format, Ali's life from the stolen bike to Parkinson's (asked by the owner, replaces Van de Velde tonight)."
   }
  ]
 }
