@@ -587,7 +587,11 @@ def draw_captions(ctx, t, pages, lines):
         if L["start"] - 0.06 <= t < L["end"] + 0.3: cur = L
     if cur:
         a = clamp((t - cur["start"] + 0.06) / 0.15)
-        fl = wrap(ctx, "(" + cur["fr"] + ")", FR_SIZE, 900)
+        fr = cur["fr"]
+        cta = cur.get("cta")
+        if cta and t >= cta["s"] - 0.06:
+            fr = cta["fr"]; a = clamp((t - cta["s"] + 0.06) / 0.15)
+        fl = wrap(ctx, "(" + fr + ")", FR_SIZE, 900)
         for i, ln in enumerate(fl):
             text(ctx, ln, W / 2, CAP_Y + 92 + i * 46, FR_SIZE, fill=hexc("FFF4C2"), stroke=OUT, lw=7, font=FONT_P, italic=True, bold=True, a=a * 0.95)
 

@@ -15,3 +15,6 @@ LINES = [
     (6, "Thanks for the question, {Z!|Zee!} Got another one? Drop it in the comments!", "Merci pour la question, Z ! T'en as une autre ? Laisse-la en commentaire !"),
     (7, "Follow Vulgarized Sport on TikTok, Instagram and YouTube!", "Suis Vulgarized Sport sur TikTok, Instagram et YouTube !"),
 ]
+
+from follow import thanks_line
+LINES[-1] = thanks_line(7)

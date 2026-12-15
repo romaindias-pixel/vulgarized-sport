@@ -18,3 +18,4 @@ put(sfx, w(10, "people") - 0.1, harp(0.3))
 put(sfx, w(11, "which"), pop(700, 0.45)); put(sfx, w(11, "next"), ding(1760, 0.4))
 DK_WIN = [(w(4, "tears"), lstart(9) + 1.2), (lstart(10) - 0.3, lend(10))]
 YDIP = [(w(4, "tears") - 0.05, w(4, "tears") + 2.0)]
+put(sfx, B[7] - 0.18, whoosh(0.4, 0.3)); put(sfx, B[7] + 0.05, pop(600, 0.4)); put(sfx, B[7] + 0.3, tada(0.3))

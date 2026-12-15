@@ -370,10 +370,97 @@ def follow_page(ctx, t, li, t0):
                 text(ctx, "+ FOLLOW", 0, 2, 24, fill=C["white"], stroke=None, lw=0)
 
 
+def follow_cta(ctx, t, cta, y=360):
+    """Small 'follow us' card shown while the call-to-action after the hook is spoken (added automatically)."""
+    s, e = cta["s"], cta["e"]
+    if t < s - 0.15 or t > e + 0.6: return
+    k = popin(t, s - 0.15, 0.4) * (1 - e_in(prog(t, e + 0.3, 0.3)))
+    if k <= 0.01: return
+    with at(ctx, W / 2, y, k):
+        panel(ctx, 0, 0, 880, 210, C["offwhite"], r=46)
+        bp = 1 + 0.08 * math.sin(t * 9)
+        with at(ctx, -320, 0, bp):
+            ellipse(ctx, 0, 0, 72, 72); fs(ctx, C["red"], lw=7)
+            rrect(ctx, -11, -40, 22, 80, 10); fs(ctx, C["white"], None)
+            rrect(ctx, -40, -11, 80, 22, 10); fs(ctx, C["white"], None)
+        text(ctx, "FOLLOW US", 70, -32, 72, fill=OUT, stroke=None, lw=0)
+        text(ctx, "for more crazy sports stories!", 70, 42, 34, fill=C["pshade"], stroke=None, lw=0, font=FONT_P, bold=True, italic=True)
+    for i in range(3):
+        hp_ = prog(t, s + 0.15 + i * 0.35, 1.1)
+        if 0 < hp_ < 1:
+            heart(ctx, W / 2 + 330 + 40 * math.sin(hp_ * 6 + i), y - 60 - 220 * hp_, 22 + 6 * i, C["red"], a=1 - hp_)
+
+
+FOLLOWER_PLAT = [("tiktok", "TIKTOK", C["teal"], ico_note), ("instagram", "INSTAGRAM", C["pink"], ico_camera)]
+
+def thanks_page(ctx, t, li, t0):
+    """End page: thanks the newest followers listed in followers.json (voice line from follow.thanks_line)."""
+    from follow import load
+    F = load()
+    vgrad(ctx, hexc("1E1A2B"), hexc("2E2552"), 0, H)
+    rr = random.Random(7)
+    for i in range(36):
+        sparkle(ctx, rr.uniform(0, W), rr.uniform(60, 1200), rr.uniform(5, 11) * (0.6 + 0.4 * abs(math.sin(t * 2 + i))), 0.7)
+    k = e_back(prog(t, t0 + 0.05, 0.4))
+    text(ctx, "THANK YOU", W / 2, 240, int(124 * k) + 1, fill=C["yellow"], stroke=OUT, lw=14, shadow=10)
+    k2 = e_back(prog(t, t0 + 0.3, 0.4))
+    text(ctx, "NEW FOLLOWERS!", W / 2, 370, int(92 * k2) + 1, fill=C["white"], stroke=OUT, lw=12, shadow=8)
+    groups = [(lab, col, ico, F[key]) for key, lab, col, ico in FOLLOWER_PLAT if F.get(key)]
+
+    def when(handle, i):
+        try: return w(li, handle) - 0.1
+        except (KeyError, IndexError): return t0 + 0.6 + i * 0.35
+
+    if groups:
+        two = len(groups) == 2
+        row, fsz, top = (70, 44, 470) if two else (100, 56, 520)
+        y = top
+        n = 0
+        for gi, (lab, col, ico, items) in enumerate(groups):
+            h = (110 if two else 140) + row * len(items)
+            kk = popin(t, t0 + 0.45 + gi * 0.2, 0.35)
+            if kk > 0.01:
+                with at(ctx, W / 2, y + h / 2, kk):
+                    panel(ctx, 0, 0, 900, h, C["offwhite"], r=40)
+                    hy = -h / 2 + (55 if two else 70)
+                    ellipse(ctx, -370, hy, 40, 40); fs(ctx, col, lw=5)
+                    with at(ctx, -370, hy, 0.75): ico(ctx)
+                    text(ctx, lab, -310, hy + 2, 44 if two else 50, fill=OUT, stroke=None, lw=0, align="l")
+                    for i, x in enumerate(items):
+                        ki = popin(t, when(x["handle"], n + i), 0.3)
+                        if ki <= 0.01: continue
+                        ry = hy + (row if two else row * 1.05) * (i + 1)
+                        with at(ctx, 0, ry, ki):
+                            text(ctx, "@" + x["handle"], -300, 0, fsz, fill=col if col != C["pink"] else C["pshade"], stroke=None, lw=0,
+                                 align="l", font=FONT_P, bold=True)
+                            heart(ctx, 360, 0, 22 + 3 * math.sin(t * 6 + i), C["red"])
+            n += len(items)
+            y += h + 34
+        if not two:
+            kf = popin(t, t0 + 1.0, 0.35)
+            if kf > 0.01:
+                with at(ctx, W / 2, 1120, kf):
+                    rrect(ctx, -300, -40, 600, 80, 40); fs(ctx, C["red"], lw=6)
+                    text(ctx, "+ FOLLOW @vulgarized.sport", 0, 2, 32, fill=C["white"], stroke=None, lw=0)
+    else:
+        kh = popin(t, t0 + 0.45, 0.45)
+        if kh > 0.01:
+            heart(ctx, W / 2, 700, 190 * kh * (1 + 0.05 * math.sin(t * 6)), C["red"], lw=10)
+        for i, (key, lab, col, ico) in enumerate(FOLLOWER_PLAT):
+            kk = popin(t, t0 + 0.8 + i * 0.25, 0.35)
+            if kk <= 0.01: continue
+            with at(ctx, W / 2 + (-230 if i == 0 else 230), 1050, kk):
+                panel(ctx, 0, 0, 400, 120, C["offwhite"], r=36)
+                ellipse(ctx, -130, 0, 40, 40); fs(ctx, col, lw=5)
+                with at(ctx, -130, 0, 0.75): ico(ctx)
+                text(ctx, lab, 40, 2, 40, fill=OUT, stroke=None, lw=0)
+
+
 def make_draw_frame(SCENES):
     def draw_frame(ctx, t, pages, lines):
         k = max(kk for kk, b in BOUND.items() if b <= t and kk in SCENES)
         SCENES[k](ctx, t)
+        if lines and lines[0].get("cta"): follow_cta(ctx, t, lines[0]["cta"])
         draw_captions(ctx, t, pages, lines)
         wipe(ctx, t, BOUND)
     return draw_frame

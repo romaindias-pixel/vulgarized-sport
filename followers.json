@@ -1,0 +1,10 @@
+{
+  "note": "3 newest followers per platform, newest first, copied by the owner from the Instagram / TikTok app (the APIs do not give follower names). 'say' = how the voice pronounces the handle.",
+  "updated": "2026-12-15",
+  "tiktok": [],
+  "instagram": [
+    {"handle": "iko_kila08", "say": "Iko Kila"},
+    {"handle": "sananerdie", "say": "Sana Nerdie"},
+    {"handle": "samedeka_05", "say": "Samedeka"}
+  ]
+}

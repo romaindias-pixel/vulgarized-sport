@@ -13,3 +13,6 @@ LINES = [
     (6, "In racing, the fastest way to win… isn't always the fair one.", "En course, le chemin le plus rapide vers la victoire… n'est pas toujours le plus juste."),
     (6, "Which story should we tell next?", "Quelle histoire on raconte ensuite ?"),
 ]
+
+from follow import thanks_line
+LINES.append(thanks_line(7))

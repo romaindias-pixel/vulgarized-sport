@@ -28,3 +28,4 @@ put(sfx, w(10, "never"), harp(0.35))
 put(sfx, w(11, "which"), pop(700, 0.45)); put(sfx, w(11, "next"), ding(1760, 0.4))
 DK_WIN = [(w(1, "qualify"), w(2, "holiday") - 0.2), (lstart(3), w(4, "call") - 0.1)]
 YDIP = []
+put(sfx, B[7] - 0.18, whoosh(0.4, 0.3)); put(sfx, B[7] + 0.05, pop(600, 0.4)); put(sfx, B[7] + 0.3, tada(0.3))

@@ -294,5 +294,8 @@ def scene6(ctx, t):
                 text(ctx, lab, -10 * d, 2, 46, fill=C["white"], stroke=OUT, lw=8)
     end_card(ctx, t, w(11, "which") - 0.15)
 
-SCENES = {1: scene1, 2: scene2, 3: scene3, 4: scene4, 5: scene5, 6: scene6}
+def scene7(ctx, t):
+    thanks_page(ctx, t, len(TL_LINES) - 1, BOUND[7])
+
+SCENES = {1: scene1, 2: scene2, 3: scene3, 4: scene4, 5: scene5, 6: scene6, 7: scene7}
 draw_frame = make_draw_frame(SCENES)

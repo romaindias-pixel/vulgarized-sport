@@ -22,5 +22,4 @@ put(sfx, w(10, "plaque") - 0.15, thud(0.5, 0.4)); put(sfx, w(10, "plaque"), ding
 put(sfx, w(11, "which"), pop(700, 0.45)); put(sfx, w(11, "next"), ding(1760, 0.4))
 DK_WIN = [(lstart(5) - 0.2, lend(5) + 0.2)]
 YDIP = [(lstart(5) - 0.2, lend(5) + 0.1)]
-put(sfx, B[7] + 0.05, pop(600, 0.4)); put(sfx, w(12, "vulgarized") - 0.05, tada(0.35))
-for wd in ("tiktok", "instagram", "youtube"): put(sfx, w(12, wd) - 0.1, pop(800, 0.4)); put(sfx, w(12, wd) + 0.05, ding(1568, 0.2))
+put(sfx, B[7] - 0.18, whoosh(0.4, 0.3)); put(sfx, B[7] + 0.05, pop(600, 0.4)); put(sfx, B[7] + 0.3, tada(0.3))

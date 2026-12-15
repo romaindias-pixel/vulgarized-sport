@@ -14,3 +14,6 @@ LINES = [
     (6, "Which story should we tell next?", "Quelle histoire on raconte ensuite ?"),
     (7, "Follow Vulgarized Sport on TikTok, Instagram and YouTube!", "Suis Vulgarized Sport sur TikTok, Instagram et YouTube !"),
 ]
+
+from follow import thanks_line
+LINES[-1] = thanks_line(7)

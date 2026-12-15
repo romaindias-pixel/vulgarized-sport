@@ -13,3 +13,6 @@ LINES = [
     (6, "Some races aren't won with speed… but with the people who never let you fall.", "Certaines courses ne se gagnent pas avec la vitesse… mais avec ceux qui ne te laissent jamais tomber."),
     (6, "Which story should we tell next?", "Quelle histoire on raconte ensuite ?"),
 ]
+
+from follow import thanks_line
+LINES.append(thanks_line(7))

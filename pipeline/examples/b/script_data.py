@@ -13,3 +13,6 @@ LINES = [
     (6, "The only Olympic team in history to refuse its medals.", "La seule équipe olympique de l'histoire à avoir refusé ses médailles."),
     (6, "Which story should we tell next?", "Quelle histoire on raconte ensuite ?"),
 ]
+
+from follow import thanks_line
+LINES.append(thanks_line(7))

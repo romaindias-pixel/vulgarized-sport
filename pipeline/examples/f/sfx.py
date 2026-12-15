@@ -23,5 +23,4 @@ put(sfx, lstart(12) - 0.1, pop(700, 0.4)); put(sfx, w(12, "z") - 0.1, tada(0.45)
 put(sfx, w(12, "got") - 0.1, pop(700, 0.45)); put(sfx, w(12, "comments"), ding(1760, 0.4))
 DK_WIN = [(w(6, "positive"), lend(6)), (lstart(9) + 0.5, lend(11) + 0.1)]
 YDIP = [(w(6, "positive") - 0.05, w(6, "positive") + 1.0)]
-put(sfx, B[7] + 0.05, pop(600, 0.4)); put(sfx, w(13, "vulgarized") - 0.05, tada(0.35))
-for wd in ("tiktok", "instagram", "youtube"): put(sfx, w(13, wd) - 0.1, pop(800, 0.4)); put(sfx, w(13, wd) + 0.05, ding(1568, 0.2))
+put(sfx, B[7] - 0.18, whoosh(0.4, 0.3)); put(sfx, B[7] + 0.05, pop(600, 0.4)); put(sfx, B[7] + 0.3, tada(0.3))

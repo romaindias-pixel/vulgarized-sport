@@ -34,3 +34,4 @@ put(sfx, w(10, "only"), ding(1568, 0.35)); put(sfx, w(10, "medals") - 0.1, stamp
 put(sfx, w(11, "which"), pop(700, 0.45)); put(sfx, w(11, "next"), ding(1760, 0.4))
 DK_WIN = [(w(6, "51"), lend(9) + 0.2)]
 YDIP = [(w(6, "51") - 0.1, lend(7))]
+put(sfx, B[7] - 0.18, whoosh(0.4, 0.3)); put(sfx, B[7] + 0.05, pop(600, 0.4)); put(sfx, B[7] + 0.3, tada(0.3))

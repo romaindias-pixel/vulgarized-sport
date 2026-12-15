@@ -5,6 +5,11 @@ try:
     from script_data import EXTRA
 except ImportError:
     EXTRA = {}
+try:
+    from script_data import NO_CTA  # set NO_CTA = True to skip the follow call-to-action after the hook
+except ImportError:
+    NO_CTA = False
+from follow import CTA, CTA_FR
 
 VOICE, SPEED = "af_heart", 1.1
 k = Kokoro("models/kokoro-timed.onnx", "models/voices-v1.0.bin")
@@ -79,7 +84,19 @@ for idx, (scene, line, fr) in enumerate(LINES):
         for w in wt:
             line_words.append({"w": w["w"], "s": round(t + w["s"], 3), "e": round(t + w["e"], 3)})
         t += len(audio) / SR
-    timeline.append({"i": idx, "scene": scene, "fr": fr, "start": round(lstart, 3), "end": round(t, 3), "words": line_words})
+    entry = {"i": idx, "scene": scene, "fr": fr, "start": round(lstart, 3), "end": round(t, 3), "words": line_words}
+    if idx == 0 and not NO_CTA:
+        # follow call-to-action right after the hook question (same line index, so scenes/sfx indexes do not move)
+        t += 0.32
+        cs = t
+        audio, wt = synth_segment(parse(CTA))
+        chunks.append((t, audio))
+        for w in wt:
+            line_words.append({"w": w["w"], "s": round(t + w["s"], 3), "e": round(t + w["e"], 3)})
+        t += len(audio) / SR
+        entry["cta"] = {"s": round(cs, 3), "e": round(t, 3), "fr": CTA_FR}
+        entry["end"] = round(t, 3)
+    timeline.append(entry)
 
 total = t + 1.3
 buf = np.zeros(int(total * SR) + SR, dtype=np.float32)

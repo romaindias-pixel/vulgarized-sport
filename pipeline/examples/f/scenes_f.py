@@ -290,31 +290,8 @@ FOLLOW = [("TIKTOK", "@vulgarized.sport", C["teal"], ico_note, "tiktok"),
           ("YOUTUBE", "@VulgarizedSport", C["red"], ico_play, "youtube")]
 
 def scene7(ctx, t):
-    t0 = BOUND[7]
-    vgrad(ctx, hexc("1E1A2B"), hexc("2E2552"), 0, H)
-    rr = random.Random(7)
-    for i in range(36):
-        sparkle(ctx, rr.uniform(0, W), rr.uniform(60, 1200), rr.uniform(5, 11) * (0.6 + 0.4 * abs(math.sin(t * 2 + i))), 0.7)
-    k = e_back(prog(t, t0 + 0.05, 0.4))
-    text(ctx, "FOLLOW", W / 2, 250, int(96 * k) + 1, fill=C["yellow"], stroke=OUT, lw=12, shadow=8)
-    k2 = e_back(prog(t, w(13, "vulgarized") - 0.05, 0.4))
-    sz = 116
-    while text_w(ctx, "VULGARIZED SPORT", sz) > 980: sz -= 4
-    text(ctx, "VULGARIZED SPORT", W / 2, 380, int(sz * k2) + 1, fill=C["white"], stroke=OUT, lw=14, shadow=10)
-    for i, (name, handle, col, ico, wd) in enumerate(FOLLOW):
-        kk = popin(t, w(13, wd) - 0.1, 0.35)
-        if kk <= 0.01: continue
-        y = 580 + i * 200
-        with at(ctx, W / 2, y, kk):
-            panel(ctx, 0, 0, 900, 160, C["offwhite"], r=40)
-            ellipse(ctx, -350, 0, 56, 56); fs(ctx, col, lw=6)
-            with at(ctx, -350, 0, 1.0): ico(ctx)
-            text(ctx, name, -260, -30, 46, fill=OUT, stroke=None, lw=0, align="l")
-            text(ctx, handle, -260, 32, 38, fill=col if col != C["pink"] else C["pshade"], stroke=None, lw=0, align="l", font=FONT_P, bold=True)
-            bp = 1 + 0.06 * math.sin(t * 7 + i)
-            with at(ctx, 330, 0, bp):
-                rrect(ctx, -96, -34, 192, 68, 34); fs(ctx, C["red"], lw=5)
-                text(ctx, "+ FOLLOW", 0, 2, 24, fill=C["white"], stroke=None, lw=0)
+    thanks_page(ctx, t, len(TL_LINES) - 1, BOUND[7])
+
 
 SCENES = {1: scene1, 2: scene2, 3: scene3, 4: scene4, 5: scene5, 6: scene6, 7: scene7}
 draw_frame = make_draw_frame(SCENES)

@@ -13,3 +13,6 @@ LINES = [
     (6, "Sometimes the best plans… are the ones you never made.", "Parfois, les meilleurs plans… sont ceux qu'on n'avait pas prévus."),
     (6, "Which story should we tell next?", "Quelle histoire on raconte ensuite ?"),
 ]
+
+from follow import thanks_line
+LINES.append(thanks_line(7))

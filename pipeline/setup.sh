@@ -3,7 +3,7 @@
 set -e
 P=$(cd "$(dirname "$0")" && pwd)
 pip install --break-system-packages -q kokoro-onnx==0.6.1 onnx cairocffi soundfile scipy pillow numpy
-mkdir -p "$P/models"
+mkdir -p "$(readlink -f "$P/models")"
 cd "$P/models"
 [ -s kokoro-v1.0.onnx ] || curl -sSL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
 [ -s voices-v1.0.bin ] || curl -sSL -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
