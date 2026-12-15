@@ -621,7 +621,7 @@
    "date": "2026-12-16",
    "slot": "morning",
    "sport": "muaythai",
-   "status": "pending",
+   "status": "approved",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -710,7 +710,7 @@
      "fight preview"
     ]
    },
-   "status": "pending"
+   "status": "approved"
   }
  ]
 }
