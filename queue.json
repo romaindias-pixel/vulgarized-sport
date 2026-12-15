@@ -76,7 +76,7 @@
    "date": "2026-12-15",
    "slot": "evening",
    "sport": "athletics",
-   "status": "approved",
+   "status": "rejected",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -98,7 +98,8 @@
      "barcelona 1992",
      "father and son"
     ]
-   }
+   },
+   "note": "Rejected by the owner (15 Dec): not « wow » enough, replaced by a crazier story."
   },
   {
    "id": "tuilagi-family",
@@ -132,7 +133,7 @@
    "date": "2026-12-16",
    "slot": "night",
    "sport": "basketball",
-   "status": "approved",
+   "status": "rejected",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -154,7 +155,8 @@
      "munich 1972",
      "sports history"
     ]
-   }
+   },
+   "note": "Rejected by the owner (15 Dec): not « wow » enough, replaced by a crazier story."
   },
   {
    "id": "roy-jones-jr-1988",
@@ -188,7 +190,7 @@
    "date": "2026-12-16",
    "slot": "morning",
    "sport": "f1",
-   "status": "approved",
+   "status": "rejected",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -210,7 +212,8 @@
      "alonso",
      "singapore grand prix"
     ]
-   }
+   },
+   "note": "Rejected by the owner (15 Dec): not « wow » enough, replaced by a crazier story."
   },
   {
    "id": "eric-the-eel-2000",
@@ -301,7 +304,7 @@
    "date": "2026-12-17",
    "slot": "morning",
    "sport": "football",
-   "status": "approved",
+   "status": "rejected",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -323,7 +326,8 @@
      "underdog",
      "football history"
     ]
-   }
+   },
+   "note": "Rejected by the owner (15 Dec): not « wow » enough, replaced by a crazier story."
   },
   {
    "id": "monti-1964",
@@ -355,6 +359,23 @@
     ]
    },
    "note": "Rejected by the owner (15 Dec): story too mild, not « wow » enough."
+  },
+  {
+   "id": "van-de-velde-1999",
+   "date": "2026-12-15",
+   "slot": "evening",
+   "sport": "golf",
+   "status": "pending",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/van-de-velde-1999.mp4",
+   "story_video": "videos/van-de-velde-1999.mp4",
+   "cover": "covers/van-de-velde-1999.jpg",
+   "note": "In production (replaces Derek Redmond)."
   }
  ]
 }
