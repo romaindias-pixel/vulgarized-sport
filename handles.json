@@ -37,6 +37,18 @@
     "Léon Marchand": {
       "handle": "leon.marchand31",
       "source": "Wikidata P2003 + instastatistics.com"
+    },
+    "Alex Honnold": {
+      "handle": "alexhonnold",
+      "source": "Wikidata P2003"
+    },
+    "Eiður Guðjohnsen": {
+      "handle": "eidurgudjohnsen",
+      "source": "Wikidata P2003"
+    },
+    "Victor Wembanyama": {
+      "handle": "wemby",
+      "source": "Wikidata P2003"
     }
   },
   "single_source": {
@@ -53,6 +65,8 @@
     "Yassine Boughanem": "@yassineboughanem only on a stats site, not confirmed",
     "Youssef Boughanem": "nothing found",
     "Eric Moussambani": "nothing found",
-    "Saenchai": "nothing on Wikidata"
+    "Saenchai": "nothing on Wikidata",
+    "Sveinn Aron Guðjohnsen": "nothing on Wikidata (16 Dec)",
+    "Andri Lucas Guðjohnsen": "nothing on Wikidata (16 Dec)"
   }
 }

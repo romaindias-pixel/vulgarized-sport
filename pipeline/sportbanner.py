@@ -25,6 +25,7 @@ SPORTS = {
     "mma": ("MMA", hexc("D64545"), hexc("A83232")),
     "muaythai": ("MUAY THAI", hexc("E07B22"), hexc("B8611A")),
     "combat": ("COMBAT SPORTS", hexc("C0392B"), hexc("962D22")),
+    "climbing": ("CLIMBING", hexc("C2703D"), hexc("9A5530")),
 }
 
 def icon(ctx, key):
@@ -158,10 +159,21 @@ def icon(ctx, key):
         ellipse(ctx, 18, -12, 16, 16); fs(ctx, None, stroke=OUT, lw=6)
         ctx.move_to(-14, -12); ctx.line_to(0, -30); ctx.line_to(18, -12); fs(ctx, None, stroke=OUT, lw=5)
 
+    elif key == "climbing":
+        _climbing_icon(ctx)
+
     elif key in ("mma", "muaythai"):
         rrect(ctx, -26, -30, 52, 50, 16); fs(ctx, C["red"] if key == "mma" else C["white"], lw=6)
         rrect(ctx, -22, 16, 44, 22, 6); fs(ctx, C["white"] if key == "mma" else C["red"], lw=5)
         ctx.move_to(-26, -4); ctx.line_to(26, -4); fs(ctx, None, stroke=OUT, lw=4)
+
+def _climbing_icon(ctx):
+    # mountain + carabiner
+    poly(ctx, [(-36, 26), (-8, -24), (4, -6), (14, -20), (38, 26)]); fs(ctx, C["white"], lw=5)
+    poly(ctx, [(-8, -24), (-16, -10), (-4, -12)]); fs(ctx, OUT, None)
+    with at(ctx, 10, 8, 1.0, 0.35):
+        rrect(ctx, -10, -18, 20, 36, 10); fs(ctx, None, stroke=OUT, lw=9)
+        rrect(ctx, -10, -18, 20, 36, 10); fs(ctx, None, stroke=C["yellow"], lw=4)
 
 def sport_banner(ctx, x, y, key, s=1.0, rot=-0.03):
     name, col, shade = SPORTS[key]
