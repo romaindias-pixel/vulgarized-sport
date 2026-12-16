@@ -42,11 +42,11 @@ You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morn
 
 ## 5. Publish for validation
 - Copy to `videos/<slug>.mp4`, `covers/<slug>.jpg` (and `videos/<slug>-story.mp4` cut to ≤ 59.5 s if the video is longer than 60 s).
-- Add the 3 entries to `queue.json` with `"status": "pending"` for tomorrow's slots (fields like the existing entries: platforms `["instagram_reel", "instagram_story", "youtube", "tiktok_reminder"]`, captions with 5 hashtags for Instagram and 5 for TikTok, YouTube title/description/tags).
+- Add the 3 entries to `queue.json` with `"status": "pending"` for tomorrow's slots (fields like the existing entries: platforms `["instagram_reel", "instagram_story", "youtube", "tiktok_reminder"]`, captions with 5 hashtags for Instagram and 5 for TikTok, YouTube title/description/tags, and `instagram_comment`: the engagement comment the posting run puts under the reel, see POSTING.md §4c).
 - Commit and push (`git -c push.negotiate=true push`).
 
 ## 6. Ask the owner (in French)
-Send each video file and cover (SendUserFile) and, for each one: topic, slot, key facts with sources, captions. Say which followers are thanked at the end and ask for the newest ones (step 2). Ask: « Je valide les 3 ? » When the owner answers OK (all or some), set those entries to `"approved"` in `queue.json` and push. If they ask for changes, apply them, rebuild, push, and ask again. Entries left `pending` are not posted.
+Send each video file and cover (SendUserFile) and, for each one: topic, slot, key facts with sources, captions, engagement comment. Say which followers are thanked at the end and ask for the newest ones (step 2). Ask: « Je valide les 3 ? » When the owner answers OK (all or some), set those entries to `"approved"` in `queue.json` and push. If they ask for changes, apply them, rebuild, push, and ask again. Entries left `pending` are not posted.
 
 ## Housekeeping
 Keep the repo light: when a video has been posted on Instagram and YouTube for more than 3 days, you may delete its mp4 from `videos/` (keep covers and queue entries).
