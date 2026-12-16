@@ -711,6 +711,39 @@
     ]
    },
    "status": "approved"
+  },
+  {
+   "id": "adhd-fighters",
+   "date": "2026-12-18",
+   "slot": "evening",
+   "sport": "boxing",
+   "status": "pending",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/adhd-fighters.mp4",
+   "story_video": "videos/adhd-fighters-story.mp4",
+   "cover": "covers/adhd-fighters.jpg",
+   "note": "Owner's idea (ADHD in combat sports). 69 s; story = first 59.5 s. Tyson Fury left out on purpose: no source quotes him saying he has ADHD (he has spoken of bipolar disorder, depression and, in Nov 2026, schizophrenia). Sources: Azim: ESPN (Oct 2024), Asian Voice (Nov 2023), Eastern Eye (Dec 2023), Slough Observer, Wikipedia. Jade Jones: Wikipedia, BoxingNews (May 2026, quoting BBC Sport), boxingshowtimes (May 2026), BBC Sport Wales via AOL (Mar 2026). Harrison: ONE Championship (2018), Sportskeeda, ADHD podcast ep. 11 (Global Player). Musumeci: Sportskeeda/ONE (2024), Wikipedia, ONE (2022). Hyperfocus: CHADD (2019), Sports Health review (2018).",
+   "instagram_caption": "Can't focus in class… but a fighting champion? 🥊🧠 Boxing, taekwondo, Muay Thai, jiu-jitsu: 4 real champions with ADHD, and one of them calls it a superpower. Which fighter should we tell next? 👇\n\n#adhd #boxing #combatsports #muaythai #sportshistory",
+   "tiktok_caption": "Can't focus in class… but a fighting champion? 🥊🧠 Boxing, taekwondo, Muay Thai, jiu-jitsu: 4 real champions with ADHD, and one of them calls it a superpower. Which fighter should we tell next? 👇 #adhd #boxing #combatsports #fighttok #sportshistory",
+   "youtube": {
+    "title": "Can't focus… but a CHAMPION? ADHD in combat sports",
+    "description": "Can't focus in class… but a fighting champion? 🥊🧠 Boxing, taekwondo, Muay Thai, jiu-jitsu: 4 real champions with ADHD, and one of them calls it a superpower. Which fighter should we tell next? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#adhd #boxing #combatsports #muaythai #sportshistory #shorts",
+    "tags": [
+     "adhd",
+     "boxing",
+     "combat sports",
+     "adam azim",
+     "jade jones",
+     "liam harrison",
+     "mikey musumeci",
+     "hyperfocus"
+    ]
+   }
   }
  ]
 }

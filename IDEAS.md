@@ -23,3 +23,5 @@ The daily production run reads this file when it chooses topics (PRODUCTION.md s
 
 ## Done
 
+- (made: `adhd-fighters`, 16 Dec) **ADHD in combat sports** ("Is it possible to become a fighting champion… with a brain that can't stay focused?"). The owner thought of Tyson Fury: NOT used, no source quotes Fury saying he has ADHD (he has spoken of bipolar disorder, depression and, in Nov 2026, schizophrenia); the owner agreed to name other champions instead. Used only athletes who said it themselves: Adam Azim (boxing, European champion, "my ADHD is like a superpower"), Jade Jones (double Olympic taekwondo champion, diagnosed after the Olympics, now a pro boxer), Liam Harrison (Muay Thai, 8 world titles), Mikey Musumeci (jiu-jitsu, 5-time IBJJF world champion). Not confirmed, do not use as ADHD: Zhang Weili, Paddy Pimblett (he only compared his eating to ADHD), Jake Paul (retracted).
+

@@ -24,6 +24,7 @@ SPORTS = {
     "triathlon": ("TRIATHLON", hexc("36B5E8"), hexc("1F8FC0")),
     "mma": ("MMA", hexc("D64545"), hexc("A83232")),
     "muaythai": ("MUAY THAI", hexc("E07B22"), hexc("B8611A")),
+    "combat": ("COMBAT SPORTS", hexc("C0392B"), hexc("962D22")),
 }
 
 def icon(ctx, key):
@@ -79,7 +80,7 @@ def icon(ctx, key):
         for sx in (-1, 1):
             rrect(ctx, sx * 24 - 6, -22, 12, 44, 4); fs(ctx, C["red"], lw=4)
             rrect(ctx, sx * 34 - 5, -15, 10, 30, 4); fs(ctx, C["blue"], lw=4)
-    elif key == "boxing":
+    elif key in ("boxing", "combat"):
         with at(ctx, 2, 0, 1.0, -0.35):
             rrect(ctx, -20, 18, 40, 22, 6); fs(ctx, C["white"], lw=5)
             ellipse(ctx, 0, -6, 28, 30); fs(ctx, C["red"], lw=6)
