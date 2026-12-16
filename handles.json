@@ -65,6 +65,10 @@
     "Floyd Mayweather Jr.": {
       "handle": "floydmayweather",
       "source": "Wikidata P2003 (Q318204)"
+    },
+    "Michael Leitch": {
+      "handle": "michael_leitch",
+      "source": "Wikidata P2003"
     }
   },
   "single_source": {
@@ -85,6 +89,8 @@
     "Sveinn Aron Guðjohnsen": "nothing on Wikidata (16 Dec)",
     "Andri Lucas Guðjohnsen": "nothing on Wikidata (16 Dec)",
     "Liam Harrison": "no Instagram handle on Wikidata (16 Dec)",
-    "Mikey Musumeci": "no Instagram handle on Wikidata (16 Dec)"
+    "Mikey Musumeci": "no Instagram handle on Wikidata (16 Dec)",
+    "Eddie Jones": "no Instagram handle on Wikidata (16 Dec)",
+    "Karne Hesketh": "no Instagram handle on Wikidata (16 Dec)"
   }
 }

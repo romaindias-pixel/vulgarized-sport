@@ -876,6 +876,40 @@
    },
    "instagram_comment": "Best French athlete ever: @wemby, Zidane, Teddy Riner, Mbappé… or someone else? 🇫🇷👇",
    "note": "Owner's idea (validated 16 Dec). 59.5 s, no story cut needed. 7-4 / 2.24 m (AP, Bleacher Report, Hello). Mother a basketball player then coach, father a track and field athlete (Hello, Olympics.com). No. 1 pick 2023 by the Spurs (Hello, SI). LeBron James, Oct 2022: 'more like an alien' (SI, CBS Sports, Yahoo); step-back threes, ball handling (CBS Sports, Yahoo). Rookie of the Year 2024 (AP, NBA.com, CBS News). Feb 2025: deep vein thrombosis in his right shoulder, out for the season (NBA.com, CBS News, Bleacher Report). 2025-26: first unanimous DPOY, youngest ever at 22, blocks leader (AP, Bleacher Report); 3rd in MVP voting and All-NBA First Team (NBA official release 27 May 2026). Beat Oklahoma City 111-103 in Game 7, unanimous West finals MVP (AP/KSL, Bleacher Report, ADN). Lost the 2026 Finals to the Knicks in Game 5 (Fox News, Fox 4, ABC7 NY). Wingspan and the 2026-27 stats not used (no second source). Handle @wemby: Wikidata P2003."
+  },
+  {
+   "id": "brighton-2015",
+   "date": "2026-12-16",
+   "slot": "night",
+   "sport": "rugby",
+   "status": "approved",
+   "platforms": [
+    "instagram_reel",
+    "instagram_story",
+    "youtube",
+    "tiktok_reminder"
+   ],
+   "video": "videos/brighton-2015.mp4",
+   "story_video": "videos/brighton-2015-story.mp4",
+   "cover": "covers/brighton-2015.jpg",
+   "note": "Owner's idea (IDEAS.md, the Miracle of Brighton). Made and posted on 16 Dec evening on the owner's live request ('poste en une' for 21h, OK for ~22h). 70 s; story = first 59.5 s. Sources: Japan Times (20 Sep 2015), NZ Herald, SCMP, ESPN (19 Sep 2015), Yahoo/PA, CNN (2019), AFP/The Citizen (2019), Irish Times (2019). Not used: bookmaker odds (66/1 vs 40-1 disagree), the film (cut for length).",
+   "instagram_caption": "Is it possible to beat the two-time world champions… with ONE World Cup win in 24 years? 🏉🇯🇵 Brighton 2015: Japan vs South Africa, and a last-minute decision nobody saw coming. Kick for the draw or go for the win? 👇\n\n#rugby #rugbyworldcup #japan #springboks #brightonmiracle",
+   "tiktok_caption": "Is it possible to beat the two-time world champions… with ONE World Cup win in 24 years? 🏉🇯🇵 Brighton 2015: Japan vs South Africa, and a last-minute decision nobody saw coming. Kick for the draw or go for the win? 👇 #rugby #rugbyworldcup #japan #springboks #sportshistory",
+   "youtube": {
+    "title": "1 World Cup win in 24 years… vs the champions? The Brighton Miracle",
+    "description": "Is it possible to beat the two-time world champions… with ONE World Cup win in 24 years? 🏉🇯🇵 Brighton 2015: Japan vs South Africa, and a last-minute decision nobody saw coming. Kick for the draw or go for the win? 👇\n\nFollow Vulgarized Sport: TikTok & Instagram @vulgarized.sport, YouTube @VulgarizedSport\n\n#rugby #rugbyworldcup #japan #springboks #brightonmiracle #shorts",
+    "tags": [
+     "rugby",
+     "rugby world cup",
+     "japan",
+     "south africa",
+     "brighton miracle",
+     "eddie jones",
+     "michael leitch",
+     "2015"
+    ]
+   },
+   "instagram_comment": "Be honest: would you have kicked for the draw… or gone for the win like @michael_leitch? 🏉👇"
   }
  ]
 }
