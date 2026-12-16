@@ -49,6 +49,14 @@
     "Victor Wembanyama": {
       "handle": "wemby",
       "source": "Wikidata P2003"
+    },
+    "Adam Azim": {
+      "handle": "adam.azim1",
+      "source": "Wikidata P2003"
+    },
+    "Jade Jones": {
+      "handle": "jadejonestkd",
+      "source": "Wikidata P2003 (Q272570, taekwondo)"
     }
   },
   "single_source": {
@@ -67,6 +75,8 @@
     "Eric Moussambani": "nothing found",
     "Saenchai": "nothing on Wikidata",
     "Sveinn Aron Guðjohnsen": "nothing on Wikidata (16 Dec)",
-    "Andri Lucas Guðjohnsen": "nothing on Wikidata (16 Dec)"
+    "Andri Lucas Guðjohnsen": "nothing on Wikidata (16 Dec)",
+    "Liam Harrison": "no Instagram handle on Wikidata (16 Dec)",
+    "Mikey Musumeci": "no Instagram handle on Wikidata (16 Dec)"
   }
 }
