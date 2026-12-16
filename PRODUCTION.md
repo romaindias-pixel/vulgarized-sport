@@ -1,6 +1,6 @@
 # Vulgarized Sport — daily production run
 
-You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morning` 08:03, `evening` 18:03, Europe/Paris; a slot is free when `queue.json` has no entry with `instagram_reel` for that date and slot, ignoring entries with `"status": "rejected"` — usually 3 videos; if tomorrow is already full, fill the free slots of the day after tomorrow instead) and send them to the owner for validation. The owner speaks French: write the final summary in French.
+You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morning` 08:03, `afternoon` 14:03, `evening` 18:03, Europe/Paris; a slot is free when `queue.json` has no entry with `instagram_reel` for that date and slot, ignoring entries with `"status": "rejected"` — usually 4 videos; if tomorrow is already full, fill the free slots of the day after tomorrow instead) and send them to the owner for validation. The owner speaks French: write the final summary in French.
 
 ## Channel rules (from the owner)
 - Short animated vertical videos (1080×1920, 30 fps, ~50–60 s) that explain a sports story simply, with humour for kids and adults, Futurama-like cartoon style, vivid soft colours. Real names allowed (public stories).
@@ -9,9 +9,9 @@ You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morn
 - **Right after the hook question**, a quick follow call-to-action: voice "Follow us for more crazy sports stories!" with a small FOLLOW card at the top of the screen, then straight into the story. `make_voice.py` adds it automatically at the end of line 0 (text in `pipeline/follow.py`) and `make_draw_frame` draws the card: do not write it in `script_data.py`, and keep the top of scene 1 (y ≈ 250–470) free of key info while it is on screen.
 - No channel logo in the videos. End with the "Which story next?" end card, then the **thank-you page for the newest followers** (scene 7): in `script_data.py` add `from follow import thanks_line` and `LINES.append(thanks_line(7))` as the last line, and in `scenes.py` `def scene7(ctx, t): thanks_page(ctx, t, len(TL_LINES) - 1, BOUND[7])`. The names come from `followers.json` (see below). The old `follow_page` is no longer used at the end.
 - Total length: aim for ≤ 60 s including the call-to-action (~2 s) and the thank-you (~5 s), so ~12 lines / ~140 words for the story itself.
-- 3 videos per day = **3 different sports**, and not the same 3 sports as the day before. Vary widely: archery, powerlifting, pétanque, equestrian, rowing, rugby, football, tennis, F1, athletics, boxing, swimming, cycling, basketball, weightlifting, and more (add a sport to `sportbanner.py` when needed).
+- 4 videos per day (owner's request, 16 Dec: 4th slot at 14:03) = **4 different sports**, and not the same sports as the day before. Vary widely: archery, powerlifting, pétanque, equestrian, rowing, rugby, football, tennis, F1, athletics, boxing, swimming, cycling, basketball, weightlifting, and more (add a sport to `sportbanner.py` when needed).
 - Topics: **crazy, improbable stories with twists** (rebondissements): absurd results, impossible comebacks, unbelievable cheats, bizarre accidents, unlikely heroes. Not only the Olympics: pro, amateur and non-professional sport are all welcome (local leagues, ultra races, village tournaments, weird records), as long as reliable sources tell the story. A story that is merely nice or sporting (e.g. a fair-play gesture) is not enough on its own: it needs a « no way! » moment. No politics, no polemics ("pas de vagues"). Check every fact with at least 2 reliable sources (web search) and keep only what they support; amateur stories need solid press coverage.
-- If a video clearly performs better than the others, make one of the 3 a related or similar topic. If a comment asks for a specific athlete or story, make one of the 3 a reply video to it (show the comment as a card at the start, like `examples/f`, and thank the commenter at the end).
+- If a video clearly performs better than the others, make one of the 4 a related or similar topic. If a comment asks for a specific athlete or story, make one of the 4 a reply video to it (show the comment as a card at the start, like `examples/f`, and thank the commenter at the end).
 
 ## 1. Setup
 - `add_repo` romaindias-pixel/vulgarized-sport with push access, clone it to `/home/claude/vulgarized-sport`.
@@ -22,12 +22,12 @@ You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morn
 - If the Claude in Chrome tools are in the session, you may read the newest followers from the followers list of @vulgarized.sport on instagram.com and tiktok.com and update the file.
 - In the validation message (step 6), show the names used and ask the owner for the newest ones (a screenshot of the followers list is enough). When they send new names: update `followers.json`, rebuild the videos not yet posted (`python3 make_voice.py`, `python3 ../../pipeline/mkaudio.py .`, `python3 make_audio.py`, `build.sh`), copy, push.
 
-## 3. Choose the 3 topics
+## 3. Choose the 4 topics
 - Read `queue.json` (already done/planned topics: do not repeat them).
 - Read `IDEAS.md`: the owner's ideas come first (at least one per day when one fits); move an idea to « Done » when you make it.
 - Windsor.ai MCP: stats of the last 30 days on Instagram and TikTok (and YouTube if connected): views, likes, comments, shares, watch time; which sport/topic and which slot did best. Read recent comments for requests.
 - For each candidate, write the hook question first and keep only the stories whose hook is truly « wow ». Entries with `"status": "rejected"` show what the owner did not like (e.g. `monti-1964`: too mild).
-- Pick 3 topics/sports, assign one per slot (US-friendly topic for `night`, Australia-friendly for `morning`, UK/Europe-friendly for `evening` when it fits).
+- Pick 4 topics/sports, assign one per slot (US-friendly topic for `night`, Australia-friendly for `morning`, Europe-friendly for `afternoon`, UK/Europe-friendly for `evening` when it fits).
 
 ## 4. Make each video (follow the examples closely)
 - `bash pipeline/new_video.sh work/<slug>` then work **inside that folder**.
@@ -42,11 +42,11 @@ You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morn
 
 ## 5. Publish for validation
 - Copy to `videos/<slug>.mp4`, `covers/<slug>.jpg` (and `videos/<slug>-story.mp4` cut to ≤ 59.5 s if the video is longer than 60 s).
-- Add the 3 entries to `queue.json` with `"status": "pending"` for tomorrow's slots (fields like the existing entries: platforms `["instagram_reel", "instagram_story", "youtube", "tiktok_reminder"]`, captions with 5 hashtags for Instagram and 5 for TikTok, YouTube title/description/tags, and `instagram_comment`: the engagement comment the posting run puts under the reel, see POSTING.md §4c; @-tag the people it names only with handles verified as in POSTING.md §4e, and add what you checked to `handles.json`).
+- Add the entries (usually 4) to `queue.json` with `"status": "pending"` for tomorrow's slots (fields like the existing entries: platforms `["instagram_reel", "instagram_story", "youtube", "tiktok_reminder"]`, captions with 5 hashtags for Instagram and 5 for TikTok, YouTube title/description/tags, and `instagram_comment`: the engagement comment the posting run puts under the reel, see POSTING.md §4c; @-tag the people it names only with handles verified as in POSTING.md §4e, and add what you checked to `handles.json`).
 - Commit and push (`git -c push.negotiate=true push`).
 
 ## 6. Ask the owner (in French)
-Send each video file and cover (SendUserFile) and, for each one: topic, slot, key facts with sources, captions, engagement comment. Say which followers are thanked at the end and ask for the newest ones (step 2). Ask: « Je valide les 3 ? » When the owner answers OK (all or some), set those entries to `"approved"` in `queue.json` and push. If they ask for changes, apply them, rebuild, push, and ask again. Entries left `pending` are not posted.
+Send each video file and cover (SendUserFile) and, for each one: topic, slot, key facts with sources, captions, engagement comment. Say which followers are thanked at the end and ask for the newest ones (step 2). Ask: « Je valide les 4 ? » When the owner answers OK (all or some), set those entries to `"approved"` in `queue.json` and push. If they ask for changes, apply them, rebuild, push, and ask again. Entries left `pending` are not posted.
 
 ## Housekeeping
 Keep the repo light: when a video has been posted on Instagram and YouTube for more than 3 days, you may delete its mp4 from `videos/` (keep covers and queue entries).

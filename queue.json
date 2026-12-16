@@ -3,6 +3,7 @@
  "slots": {
   "night": "00:03",
   "morning": "08:03",
+  "afternoon": "14:03",
   "evening": "18:03"
  },
  "base_urls": [

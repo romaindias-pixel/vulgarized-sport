@@ -1,4 +1,4 @@
-# Vulgarized Sport — posting run (scheduled 3×/day)
+# Vulgarized Sport — posting run (scheduled 4×/day)
 
 You are running a scheduled posting run for **Vulgarized Sport**, an account of short animated videos that explain sports stories (English voice, TikTok / Instagram / YouTube). The owner speaks French: write your final summary **in French**, short and phone-friendly.
 
@@ -6,7 +6,7 @@ The owner explicitly asked for these posts to go out automatically: posting entr
 
 ## 1. Where are we?
 - Current time in Europe/Paris: `TZ=Europe/Paris date "+%F %H:%M"`.
-- Slot: `night` if the hour is 23, 0 or 1 · `morning` if 7, 8 or 9 · `evening` if 17, 18 or 19. The slot date is the Paris calendar date of the run (the 00:03 run of 16 Dec is `2026-12-16 night`).
+- Slot: `night` if the hour is 23, 0 or 1 · `morning` if 7, 8 or 9 · `afternoon` if 13, 14 or 15 (added 16 Dec, first used 17 Dec) · `evening` if 17, 18 or 19. Slot order in a day: night, morning, afternoon, evening (for the catch-up of the previous 2 slots). The slot date is the Paris calendar date of the run (the 00:03 run of 16 Dec is `2026-12-16 night`).
 - Queue: `curl -s "https://raw.githubusercontent.com/romaindias-pixel/vulgarized-sport/main/queue.json?nocache=$(date +%s)"`.
 - Selected posts = entries with `status == "approved"` and the same `date` and `slot`. Several entries can share a slot (e.g. a new video on all platforms + an older one only on YouTube).
 - Catch-up: also select approved entries from the previous 2 slots that are missing on a platform (see duplicate checks). Never post more than 2 Instagram reels in one run.
