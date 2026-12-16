@@ -2,17 +2,48 @@
   "note": "Instagram handles of people named in our comments, checked before tagging (POSTING.md §4e). 'verified' = safe to @-tag. 'not_found' = write the name without @ (re-check at most once a month). Never tag fan or tribute accounts.",
   "updated": "2026-12-16",
   "verified": {
-    "Jake Paul": {"handle": "jakepaul", "source": "Wikidata P2003"},
-    "Lance Armstrong": {"handle": "lancearmstrong", "source": "Wikidata P2003"},
-    "Manu Tuilagi": {"handle": "tuilagimanu", "source": "Wikidata P2003 + leicestertigers.com player page"},
-    "Hidilyn Diaz": {"handle": "hidilyndiaz", "source": "Wikidata P2003"},
-    "Roy Jones Jr.": {"handle": "royjonesjrofficial", "source": "Wikidata P2003"},
-    "John Isner": {"handle": "johnrisner", "source": "Wikidata P2003"},
-    "Nicolas Mahut": {"handle": "nicomahut", "source": "Wikidata P2003"},
-    "Diego Maradona": {"handle": "maradona", "source": "Wikidata P2003 (died 2020, account kept by his family)"}
+    "Jake Paul": {
+      "handle": "jakepaul",
+      "source": "Wikidata P2003"
+    },
+    "Lance Armstrong": {
+      "handle": "lancearmstrong",
+      "source": "Wikidata P2003"
+    },
+    "Manu Tuilagi": {
+      "handle": "tuilagimanu",
+      "source": "Wikidata P2003 + leicestertigers.com player page"
+    },
+    "Hidilyn Diaz": {
+      "handle": "hidilyndiaz",
+      "source": "Wikidata P2003"
+    },
+    "Roy Jones Jr.": {
+      "handle": "royjonesjrofficial",
+      "source": "Wikidata P2003"
+    },
+    "John Isner": {
+      "handle": "johnrisner",
+      "source": "Wikidata P2003"
+    },
+    "Nicolas Mahut": {
+      "handle": "nicomahut",
+      "source": "Wikidata P2003"
+    },
+    "Diego Maradona": {
+      "handle": "maradona",
+      "source": "Wikidata P2003 (died 2020, account kept by his family)"
+    },
+    "Léon Marchand": {
+      "handle": "leon.marchand31",
+      "source": "Wikidata P2003 + instastatistics.com"
+    }
   },
   "single_source": {
-    "Alesana Tuilagi": {"handle": "alextuilagi24", "source": "Wikidata P2003 only, confirm before tagging"}
+    "Alesana Tuilagi": {
+      "handle": "alextuilagi24",
+      "source": "Wikidata P2003 only, confirm before tagging"
+    }
   },
   "not_found": {
     "Cédric Doumbé": "no handle on Wikidata or in the articles read (16 Dec)",
