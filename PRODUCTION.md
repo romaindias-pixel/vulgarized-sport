@@ -42,7 +42,7 @@ You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morn
 
 ## 5. Publish for validation
 - Copy to `videos/<slug>.mp4`, `covers/<slug>.jpg` (and `videos/<slug>-story.mp4` cut to ≤ 59.5 s if the video is longer than 60 s).
-- Add the 3 entries to `queue.json` with `"status": "pending"` for tomorrow's slots (fields like the existing entries: platforms `["instagram_reel", "instagram_story", "youtube", "tiktok_reminder"]`, captions with 5 hashtags for Instagram and 5 for TikTok, YouTube title/description/tags, and `instagram_comment`: the engagement comment the posting run puts under the reel, see POSTING.md §4c).
+- Add the 3 entries to `queue.json` with `"status": "pending"` for tomorrow's slots (fields like the existing entries: platforms `["instagram_reel", "instagram_story", "youtube", "tiktok_reminder"]`, captions with 5 hashtags for Instagram and 5 for TikTok, YouTube title/description/tags, and `instagram_comment`: the engagement comment the posting run puts under the reel, see POSTING.md §4c; @-tag the people it names only with handles verified as in POSTING.md §4e, and add what you checked to `handles.json`).
 - Commit and push (`git -c push.negotiate=true push`).
 
 ## 6. Ask the owner (in French)
