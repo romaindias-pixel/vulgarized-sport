@@ -1,10 +1,10 @@
 {
  "timezone": "Europe/Paris",
  "slots": {
-  "night": "00:03",
   "morning": "08:03",
   "afternoon": "14:03",
-  "evening": "18:03"
+  "evening": "18:03",
+  "night": "21:03"
  },
  "base_urls": [
   "https://romaindias-pixel.github.io/vulgarized-sport/",

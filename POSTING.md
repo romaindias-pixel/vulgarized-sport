@@ -6,7 +6,7 @@ The owner explicitly asked for these posts to go out automatically: posting entr
 
 ## 1. Where are we?
 - Current time in Europe/Paris: `TZ=Europe/Paris date "+%F %H:%M"`.
-- Slot: `night` if the hour is 23, 0 or 1 · `morning` if 7, 8 or 9 · `afternoon` if 13, 14 or 15 (added 16 Dec, first used 17 Dec) · `evening` if 17, 18 or 19. Slot order in a day: night, morning, afternoon, evening (for the catch-up of the previous 2 slots). The slot date is the Paris calendar date of the run (the 00:03 run of 16 Dec is `2026-12-16 night`).
+- Slot: `morning` if the hour is 7, 8 or 9 · `afternoon` if 13, 14 or 15 · `evening` if 17, 18 or 19 · `night` if 20, 21 or 22. Slot order in a day: morning, afternoon, evening, night (for the catch-up of the previous 2 slots). The slot date is the Paris calendar date of the run. Schedule changed on 16 Dec from the stats (the audience is mostly French): `night` moved from 00:03 to 21:03 and `afternoon` (14:03) was added. `night` entries dated 2026-12-16 or earlier were already handled at 00:03 under the old schedule: never select them.
 - Queue: `curl -s "https://raw.githubusercontent.com/romaindias-pixel/vulgarized-sport/main/queue.json?nocache=$(date +%s)"`.
 - Selected posts = entries with `status == "approved"` and the same `date` and `slot`. Several entries can share a slot (e.g. a new video on all platforms + an older one only on YouTube).
 - Catch-up: also select approved entries from the previous 2 slots that are missing on a platform (see duplicate checks). Never post more than 2 Instagram reels in one run.
@@ -18,7 +18,7 @@ Media URLs: for a path like `videos/x.mp4`, try each prefix of `base_urls` in or
 
 ## 3. For each selected post and each platform in `platforms`
 - **instagram_reel**: duplicate check with `get_data` (instagram; fields `media_id, timestamp, media_caption, media_product_type`; `date_preset: last_7dT`): skip if a reel caption starts with the same first 40 characters. Otherwise `instagram_create_video_post` with `video_url`, `caption = instagram_caption`, `cover_url` = the post's `cover` URL, `is_ai_generated: true`, `share_to_feed: true`. Then post the reel's engagement comment (§4c).
-- **instagram_story**: `instagram_create_story` with `video_url` = the `story_video` URL (max 60 s). Post the story only once per entry (if the reel was skipped as a duplicate, also skip the story).
+- **instagram_story**: `instagram_create_story` with `video_url` = the `story_video` URL (max 60 s). Duplicate check: skip if `get_action_history` shows a successful `create_story` with the same video file in the last 7 days. Post the story only once per entry (if the reel was skipped as a duplicate, also skip the story).
 - **youtube**: only if the youtube connector has an account. Duplicate check with `get_data` on youtube (call `get_fields` first; use the video title field) for the last 30 days: skip if the title is already there. Otherwise `youtube_upload_video` with `title` = youtube.title (add " #shorts" if it stays ≤ 100 characters), `description`, `tags`, `made_for_kids: false`, `privacy_status: "public"`, `category_id: "17"`. If YouTube is not connected, say so in the summary (the owner must connect it in Windsor).
 - **tiktok_reminder** (TikTok): try automatic posting first, then fall back to the manual reminder.
   - Only for entries of the **current slot** (no catch-up on TikTok: the owner may have posted older ones by hand).

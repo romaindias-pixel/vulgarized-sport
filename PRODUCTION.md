@@ -1,6 +1,6 @@
 # Vulgarized Sport — daily production run
 
-You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morning` 08:03, `afternoon` 14:03, `evening` 18:03, Europe/Paris; a slot is free when `queue.json` has no entry with `instagram_reel` for that date and slot, ignoring entries with `"status": "rejected"` — usually 4 videos; if tomorrow is already full, fill the free slots of the day after tomorrow instead) and send them to the owner for validation. The owner speaks French: write the final summary in French.
+You produce the videos for **tomorrow's free slots** (slots `morning` 08:03, `afternoon` 14:03, `evening` 18:03, `night` 21:03, Europe/Paris; a slot is free when `queue.json` has no entry with `instagram_reel` for that date and slot, ignoring entries with `"status": "rejected"` — usually 4 videos; if tomorrow is already full, fill the free slots of the day after tomorrow instead) and send them to the owner for validation. The owner speaks French: write the final summary in French.
 
 ## Channel rules (from the owner)
 - Short animated vertical videos (1080×1920, 30 fps, ~50–60 s) that explain a sports story simply, with humour for kids and adults, Futurama-like cartoon style, vivid soft colours. Real names allowed (public stories).
@@ -27,7 +27,7 @@ You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morn
 - Read `IDEAS.md`: the owner's ideas come first (at least one per day when one fits); move an idea to « Done » when you make it.
 - Windsor.ai MCP: stats of the last 30 days on Instagram and TikTok (and YouTube if connected): views, likes, comments, shares, watch time; which sport/topic and which slot did best. Read recent comments for requests.
 - For each candidate, write the hook question first and keep only the stories whose hook is truly « wow ». Entries with `"status": "rejected"` show what the owner did not like (e.g. `monti-1964`: too mild).
-- Pick 4 topics/sports, assign one per slot (US-friendly topic for `night`, Australia-friendly for `morning`, Europe-friendly for `afternoon`, UK/Europe-friendly for `evening` when it fits).
+- Pick 4 topics/sports, assign one per slot. The audience is mostly French-speaking (TikTok viewers 78-95% France, Belgium, Switzerland on 16 Dec), so every slot targets Europe: put the strongest topic at `night` (21:03, prime time) or `evening`, a lighter one at `afternoon`.
 
 ## 4. Make each video (follow the examples closely)
 - `bash pipeline/new_video.sh work/<slug>` then work **inside that folder**.
@@ -47,6 +47,10 @@ You produce the videos for **tomorrow's free slots** (slots `night` 00:03, `morn
 
 ## 6. Ask the owner (in French)
 Send each video file and cover (SendUserFile) and, for each one: topic, slot, key facts with sources, captions, engagement comment. Say which followers are thanked at the end and ask for the newest ones (step 2). Ask: « Je valide les 4 ? » When the owner answers OK (all or some), set those entries to `"approved"` in `queue.json` and push. If they ask for changes, apply them, rebuild, push, and ask again. Entries left `pending` are not posted.
+
+## 7. Posting-time check (owner's request, 16 Dec: post when videos do best)
+- Every run, append to `stats/views.csv` one row per Instagram reel and TikTok video posted in the last 7 days (Windsor: Instagram `media_id, timestamp, media_views`; TikTok `video_id, video_create_datetime, video_views_count`; both timestamps are UTC): `snapshot_utc,platform,media_id,queue_id,slot,posted_paris,hours_since_post,views`. Match `queue_id` by the first 40 characters of the caption; `slot` from the Paris posting hour (8 morning, 14 afternoon, 18 evening, 21 night, other = manual). Commit it with the rest.
+- Once a week (Monday), and as soon as each slot has at least 5 videos: for each video keep the row closest to 24 h after posting, take the median views per slot and platform, and tell the owner which slot does best and worst. If one slot is clearly weaker (at least 30% below the median of the others for 2 weeks), propose a new time for it; change the schedule (both scheduled tasks, `queue.json` slots, POSTING.md) only after the owner's OK. Topic matters more than time, so say how many videos the comparison rests on.
 
 ## Housekeeping
 Keep the repo light: when a video has been posted on Instagram and YouTube for more than 3 days, you may delete its mp4 from `videos/` (keep covers and queue entries).
