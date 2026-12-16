@@ -57,6 +57,14 @@
     "Jade Jones": {
       "handle": "jadejonestkd",
       "source": "Wikidata P2003 (Q272570, taekwondo)"
+    },
+    "Rodtang Jitmuangnon": {
+      "handle": "rodtang_jimungnon",
+      "source": "Wikidata P2003 (Q47545251)"
+    },
+    "Floyd Mayweather Jr.": {
+      "handle": "floydmayweather",
+      "source": "Wikidata P2003 (Q318204)"
     }
   },
   "single_source": {
