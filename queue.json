@@ -497,8 +497,8 @@
     "tiktok_reminder"
    ],
    "id": "muggsy-bogues",
-   "date": "2026-12-17",
-   "slot": "afternoon",
+   "date": "2026-12-18",
+   "slot": "night",
    "sport": "basketball",
    "video": "videos/muggsy-bogues.mp4",
    "story_video": "videos/muggsy-bogues-story.mp4",
@@ -563,7 +563,7 @@
     "tiktok_reminder"
    ],
    "id": "kenya-running",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "slot": "morning",
    "sport": "athletics",
    "video": "videos/kenya-running.mp4",
@@ -621,8 +621,8 @@
   },
   {
    "id": "dagestan-ufc",
-   "date": "2026-12-17",
-   "slot": "evening",
+   "date": "2026-12-19",
+   "slot": "night",
    "sport": "mma",
    "status": "approved",
    "platforms": [
@@ -685,8 +685,8 @@
   },
   {
    "id": "spud-webb",
-   "date": "2026-12-18",
-   "slot": "night",
+   "date": "2026-12-21",
+   "slot": "evening",
    "sport": "basketball",
    "status": "pending",
    "platforms": [
@@ -783,7 +783,7 @@
   },
   {
    "id": "honnold-el-capitan",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "slot": "night",
    "sport": "climbing",
    "status": "pending",
@@ -815,8 +815,8 @@
   },
   {
    "id": "gudjohnsen-family",
-   "date": "2026-12-19",
-   "slot": "morning",
+   "date": "2026-12-21",
+   "slot": "afternoon",
    "sport": "football",
    "status": "pending",
    "platforms": [
@@ -847,8 +847,8 @@
   },
   {
    "id": "wembanyama",
-   "date": "2026-12-19",
-   "slot": "evening",
+   "date": "2026-12-20",
+   "slot": "night",
    "sport": "basketball",
    "status": "pending",
    "platforms": [

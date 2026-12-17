@@ -7,6 +7,7 @@ The owner explicitly asked for these posts to go out automatically: posting entr
 ## 1. Where are we?
 - Current time in Europe/Paris: `TZ=Europe/Paris date "+%F %H:%M"`.
 - Slot: `morning` if the hour is 7, 8 or 9 · `afternoon` if 13, 14 or 15 · `evening` if 17, 18 or 19 · `night` if 20, 21 or 22. Slot order in a day: morning, afternoon, evening, night (for the catch-up of the previous 2 slots). The slot date is the Paris calendar date of the run. Schedule changed on 16 Dec from the stats (the audience is mostly French): `night` moved from 00:03 to 21:03 and `afternoon` (14:03) was added. `night` entries dated 2026-12-16 or earlier were already handled at 00:03 under the old schedule: never select them.
+- **17–20 Dec 2026 (owner's request, Claude usage limit): 1 post per day at 21:03 (`night`), back to 4 slots on Monday 21 Dec.** The queue is dated accordingly; do not move entries yourself.
 - Queue: `curl -s "https://raw.githubusercontent.com/romaindias-pixel/vulgarized-sport/main/queue.json?nocache=$(date +%s)"`.
 - Selected posts = entries with `status == "approved"` and the same `date` and `slot`. Several entries can share a slot (e.g. a new video on all platforms + an older one only on YouTube).
 - Catch-up: also select approved entries from the previous 2 slots that are missing on a platform (see duplicate checks). Never post more than 2 Instagram reels in one run.
