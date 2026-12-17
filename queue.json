@@ -519,7 +519,7 @@
      "sports history"
     ]
    },
-   "status": "approved"
+   "status": "manual"
   },
   {
    "id": "marchand-beijing",
@@ -585,7 +585,7 @@
      "sports science"
     ]
    },
-   "status": "pending"
+   "status": "manual"
   },
   {
    "platforms": [
@@ -624,7 +624,7 @@
    "date": "2026-12-19",
    "slot": "night",
    "sport": "mma",
-   "status": "approved",
+   "status": "manual",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -688,7 +688,7 @@
    "date": "2026-12-21",
    "slot": "evening",
    "sport": "basketball",
-   "status": "pending",
+   "status": "manual",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -786,7 +786,7 @@
    "date": "2026-12-21",
    "slot": "night",
    "sport": "climbing",
-   "status": "pending",
+   "status": "manual",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -818,7 +818,7 @@
    "date": "2026-12-21",
    "slot": "afternoon",
    "sport": "football",
-   "status": "pending",
+   "status": "manual",
    "platforms": [
     "instagram_reel",
     "instagram_story",
@@ -850,7 +850,7 @@
    "date": "2026-12-20",
    "slot": "night",
    "sport": "basketball",
-   "status": "pending",
+   "status": "manual",
    "platforms": [
     "instagram_reel",
     "instagram_story",
