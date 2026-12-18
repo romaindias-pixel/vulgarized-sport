@@ -563,13 +563,13 @@
     "tiktok_reminder"
    ],
    "id": "kenya-running",
-   "date": "2026-12-21",
+   "date": "2026-12-17",
    "slot": "morning",
    "sport": "athletics",
    "video": "videos/kenya-running.mp4",
    "story_video": "videos/kenya-running-story.mp4",
    "cover": "covers/kenya-running.jpg",
-   "note": "Owner's idea (sport factories). Sources: NPR (Epstein), World Athletics, Yahoo Sports, Scientific American, ASU Global Sport Matters. Moved from 17 Dec morning to 18 Dec morning on 16 Dec: the owner asked for Léon Marchand in the first slot not yet validated.",
+   "note": "Owner's idea (sport factories). Sources: NPR (Epstein), World Athletics, Yahoo Sports, Scientific American, ASU Global Sport Matters. Moved from 17 Dec morning to 18 Dec morning on 16 Dec: the owner asked for Léon Marchand in the first slot not yet validated. Posted by hand by the owner on 17 Dec at 11:23 on Instagram (reel media_id 18235379872335672) and TikTok (7720216682978970913), so status 'manual' (never post it again): the 21 Dec morning slot is free.",
    "instagram_caption": "One small tribe… more sub-2:10 marathon runners in ONE month than the USA in its whole history 🏃🏾‍♂️🇰🇪 Altitude, childhood, culture… and hunger. Which country should we explain next? 👇\n\n#running #marathon #kenya #iten #sportshistory",
    "tiktok_caption": "One small tribe… more sub-2:10 marathon runners in ONE month than the USA in its whole history 🏃🏾‍♂️🇰🇪 Altitude, childhood, culture… and hunger. Which country should we explain next? 👇 #running #marathon #kenya #runtok #sportshistory",
    "youtube": {
@@ -585,7 +585,7 @@
      "sports science"
     ]
    },
-   "status": "pending"
+   "status": "manual"
   },
   {
    "platforms": [
